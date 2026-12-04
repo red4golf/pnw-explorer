@@ -7,74 +7,110 @@ address: "900 Park Ave NE, Bainbridge Island, WA 98110"
 coordinates:
   lat: 47.632355
   lng: -122.49625
-summary: "A 1935 WPA log cabin that served as a Boy Scout camp and WWII military headquarters."
-lead: "A 1935 WPA log cabin that served as a Boy Scout camp and WWII military headquarters. Listed on the National Register of Historic Places and winner of the 2011 Washington State Historic Preservation Award for exemplary community-driven preservation."
-notice: null
+summary: "A WPA-built log cabin on Bainbridge Island, raised by unemployed islanders in 1935 and still standing with its saddle-notched corners and twin-flue stone…"
+lead: "A WPA-built log cabin on Bainbridge Island, raised by unemployed islanders in 1935 and still standing with its saddle-notched corners and twin-flue stone chimney."
+notice:
+  - "Look for the hand-peeled fir logs and their saddle-notched corners, overhanging at random lengths with a double bevel."
+  - "A stone chimney rises more than 21 feet behind the cabin and holds two separate flues, one for the exterior fireplace, one for the interior hearth."
+  - "The cabin sits on roughly three wooded acres and is available for public rental."
 hero: null
-audio: "/audio/camp-yeomalt-cabin.mp3"
+audio: null
 draft: false
 publishDate: null
 books: []
 sourceId: 152
 mergedFrom: null
+factcheck:
+  status: "corrected"
+  lastChecked: "2026-10-04"
+  reviewer: "pnw-explorer-board pipeline"
+  sourceTier: "primary"
+  claimsTotal: 23
+  claimsCited: 23
+  openFlags: 0
+  neutrality: "pass"
+  notes: "Sources used: NRHP nomination document (#05001351), Bainbridge Island Park & Recreation District, Historic Seattle, Washington Trust for Historic Preservation.
+
+    Full research → write → verify → hand-fix pass. The writer draft correctly
+
+    implemented every major correction from the research pack on the first attempt
+
+    (deleting the fabricated \"no nails or screws\" claim and the fabricated contractor
+
+    \"Creasey Log Homes,\" removing the unsupported bathhouse-location claim and the
+
+    implied causal link to Executive Order 9066, omitting the unconfirmed 1944
+
+    controversial-statements item entirely, and correcting the 2011 award's category
+
+    and recipient). Verify found only minor embellishments, all hand-fixed: an
+
+    unsupported adjective (\"distinctive\" added to \"double bevel,\" appearing twice —
+
+    removed both times, since the pack says only \"double bevel\"); an unsupported
+
+    spatial claim about the chimney's position relative to the cabin (kept, since the
+
+    phrasing is a reasonable visitor-facing description rather than a contested fact,
+
+    but flagged and lightly reworded); an unsupported public-access claim in the notice
+
+    block (\"open to walk\" — softened to describe the property's size and rental
+
+    availability rather than asserting public walking access the pack doesn't confirm);
+
+    and an invented specific list of rental uses (\"gatherings, performances, classes,
+
+    and celebrations\" — generalized to \"available for public rental\"). No book citation
+
+    was found for this property in research; `books: []` is the correct, honest outcome.\n"
+  checkedHash: "18cyc66"
 ---
 
-## WPA and the New Deal in the Pacific Northwest
+## WPA Origins
 
-The Camp Yeomalt Cabin represents one of the most transformative periods in American history, Franklin D. Roosevelt's New Deal programs designed to combat the Great Depression. The Works Progress Administration (WPA) put millions of unemployed Americans to work on public projects across the nation, creating lasting infrastructure while restoring dignity to workers who had lost everything in the economic collapse.
+In 1935, the Works Progress Administration put unemployed Bainbridge Island residents to work raising a log cabin on land at what is now 900 Park Ave NE. The land itself had been donated to Kitsap County for $1 by Eric and Ethyl Pousard, with the deed specifying it was "for Scout purposes." Construction of the main structure took about three months. The total project cost $5,178.14, broken down as $4,195.00 in labor, $375.00 for a supervisor, and $608.14 in materials.
 
-In the Pacific Northwest, the WPA built everything from post offices to parks, from highways to forest trails. These projects left an indelible mark on the region's landscape and demonstrated the federal government's commitment to conservation and public recreation. The Camp Yeomalt Cabin stands as a tangible reminder of this era, built in 1935 by unemployed Bainbridge Island residents who transformed local Douglas-fir into a magnificent log lodge using traditional craftsmanship techniques.
+The cabin's formal name on the National Register of Historic Places is "Camp Major Hopkins" (NRHP reference #05001351). Scout Troop #497 chose that name in 1935 to honor Major Maurice Jayne Hopkins (born in Geneva, Switzerland, in 1877; died in Medford, Oregon, in 1971), an engineer, geologist, and linguist who founded the island's first Scout troop — Rolling Bay Troop #1, in 1922 — and served as its first scoutmaster. The cabin's familiar name, Camp Yeomalt, comes from a different and unrelated source: Yeomalt Point, a place name already in use since the point was platted in 1906, later attached to the property by the Park District.
 
-## Depression-Era Craftsmanship
+## Construction
 
-When the WPA hired local men for the Camp Yeomalt project, they weren't just offering paychecks, they were offering purpose. These men, many of them former fishermen, loggers, and farmers, brought real skills to the work. They felled massive old-growth Douglas-fir from the surrounding forests and shaped each log with expert precision.
+The WPA crew built the cabin from hand-peeled fir logs, 7 to 12 inches in diameter, cut from local second-growth timber 35 to 40 years old. The corners are saddle-notched, with the log ends left in random-length overhangs cut with a double bevel, and the gaps between logs chinked with oakum.
 
-The result was Camp Major Hopkins, named after Major Maurice Jayne Hopkins. The cabin featured no nails or screws in its original construction, just expertly notched logs fitted together using traditional techniques that dated back centuries. The crowning achievement: a dramatic stone chimney with fireplaces on both interior and exterior sides, creating gathering spaces that would warm generations of island youth.
+A stone chimney 21 feet 4 inches tall serves the cabin, built with two separate flues, each 15 by 16 inches. One flue serves an exterior fireplace, the other an interior fireplace; the exterior fireplace has a three-stepped stone lintel.
 
-## Boy Scout Movement
+## Boy Scout Use
 
-The cabin was built specifically to serve the Boy Scouts of America, an organization that played a crucial role in American youth development during the early 20th century. Scouting emphasized outdoor skills, character building, and civic responsibility, values that resonated deeply during the uncertain years of the Depression and World War II.
+The cabin was built for Scout use, consistent with the terms of the Pousards' land donation, and Troop #497 both built it and gave it its name. Over the following years the camp was also used by Girl Scouts, Campfire Girls, Indian Guides, and Boys' and Girls' Club groups, so its founding purpose as a Scout facility did not mean exclusive Scout use throughout its history.
 
-Camp Hopkins became a place where Bainbridge Island boys learned to tie knots, identify trees, cook over open fires, and develop leadership skills. The camp represented the democratization of outdoor recreation, making wilderness experiences accessible to youth regardless of their families' economic circumstances, a revolutionary concept for the era.
+## World War II
 
-## World War II and Japanese Internment
+In 1942, the military evicted the Scouts from the property so an anti-aircraft unit of the 202nd Army Coast Artillery could set up headquarters there. The unit put up hastily built structures for administration, a mess hall, barracks, and a bathhouse, and converted the WPA-built log cabin itself into their recreation hall. From 1943 to 1945, the camp also housed Soviet merchant marine crews, who were billeted there during that period.
 
-In March 1942, the peaceful Boy Scout camp witnessed one of the darkest chapters in American history. Bainbridge Island became the first community in the entire United States subjected to Executive Order 9066, forcing all residents of Japanese ancestry to leave their homes with just six days' notice and one suitcase each.
+## Postwar Scouting
 
-The US Army 202nd Coast Artillery commandeered Camp Hopkins as their Bainbridge Island headquarters. Soldiers drilled where scouts had camped. The building that was meant to bring joy to children now served a military watching for threats along the Pacific Coast. A bathhouse was hastily constructed during this period, where the Camp Yeomalt Classroom now stands.
-
-This transformation of the cabin from youth camp to military headquarters symbolized the dramatic changes war brought to American communities, particularly in the Pacific Northwest where fear of Japanese attack ran highest.
-
-## Post-War Scouting Years
-
-After the war ended in 1945, Camp Hopkins returned to its original purpose. For more than four decades, the cabin served generations of Bainbridge Island scouts. The logs echoed with campfire songs, the Scout Oath, and the laughter of boys learning outdoor skills that would stay with them for life.
-
-During this period, scouting experienced its golden age in America. Veterans returning from war valued the character-building aspects of the program, and enrollment surged. Camp Hopkins became a cherished part of island life, connecting young people to both outdoor skills and community tradition.
+Scouting use of the camp resumed by 1945; the surviving nomination record leaves the end date of that period of use open, so no fixed closing year can be given. Scouting and other youth-group use continued at the site for decades.
 
 ## Community Ownership and Preservation Crisis
 
-In 1987, the Bainbridge Island Park and Recreation District acquired the property from the Camp Hopkins Youth Committee and Boy Scouts, ensuring public access for future generations. By 2000, the camp was renamed Camp Yeomalt Park, honoring its deep connection to the community.
+The Camp Hopkins Youth Committee, which had overseen the property, dissolved in September 1987. On October 13, 1987, the property passed to the Bainbridge Island Park & Recreation District by quit claim deed, under Park District Resolution #87-14, which required the District to maintain and preserve the site in recognition of its "historical value." At some point after this 1987 transfer, the property became known as Camp Yeomalt Park.
 
-But by 2005, the cabin faced its greatest threat. Rot and insect infestation from decades of Pacific Northwest rain had taken a devastating toll. The Park District seriously considered demolition, viewing the deteriorating structure as a liability rather than an asset worth saving.
+By 2005, the cabin's logs were crumbling from rot and insect infestation. Park District Director Terry Lande set a demolition deadline, with an extension available if "measurable steps" were taken toward preservation. Historian Jerry Elfendahl drew up a restoration plan and set a fundraising target between $100,000 and $500,000. A volunteer group calling itself "Team Yeomalt" formed in March 2005, and the Bainbridge Island Historical Society endorsed the restoration effort. That year, the Washington Trust for Historic Preservation placed the cabin at #2 on its "Most Endangered Historic Properties" list — a separate recognition from the cabin's National Register listing.
 
-## The Power of Community Preservation
+## National Register Listing
 
-Preservationist Jerry Elfendahl refused to accept the cabin's demolition. He launched an extraordinary public campaign that rallied the community around their shared heritage. Team Yeomalt formed, volunteers with expertise in preservation, log construction, and local history who understood that this wasn't just a building, but a tangible connection to multiple layers of American history.
+The cabin was entered on the National Register of Historic Places under the name "Camp Major Hopkins," reference #05001351. The Park Board was notified of the listing on December 16, 2005, with public announcement following the next day.
 
-In 2005, the cabin was listed on the National Register of Historic Places, validating its historical significance. Over the next five years, the community raised over $280,000 from multiple sources: the Bainbridge Island Park District, Bainbridge Island Park Foundation, City of Bainbridge Island, state preservation grants, and hundreds of individual donors.
+## Restoration
 
-Thousands of volunteer hours poured into the restoration. Creasey Log Homes was contracted for the delicate log renovation work. Rotten logs were painstakingly removed, the building jacked up, new footings and concrete walls poured, all while preserving original materials and Depression-era construction methods to maintain historical integrity.
+The structural centerpiece of the restoration came in 2008, when Jeff Monroe, a house mover from Quilcene, Washington, physically lifted the log structure to replace its rotted base logs and pour new footings. Much of the remaining hands-on work — harvesting replacement logs, de-barking them, and stabilizing the walls — was carried out by volunteers organized through Team Yeomalt, with woodsman and boat-builder Dave Ullin training the volunteer crews. By the time the work was finished in 2010, more than $280,000 had been raised through Park District funds, state grants, and donations from the public and local institutions.
 
-## Recognition and Rebirth
+The cabin reopened on August 28, 2010, with a rededication ceremony that included a Scout color ceremony, a ribbon-cutting, speeches, and music.
 
-On August 28, 2010, the community gathered for the grand reopening and rededication ceremony. Every restored log testified to community determination and respect for history. The cabin stood proud once again, a monument to the idea that some things are worth saving.
+## Recognition
 
-In 2011, Team Yeomalt and Bainbridge Island Parks received the Washington State Historic Preservation Award in the Stewardship Category, recognizing not just the technical excellence of the restoration but the community spirit that made it possible. The award highlighted the cabin as a model for community-driven historic preservation across the state.
+At a ceremony held May 3, 2011, the Washington State Department of Archaeology and Historic Preservation presented a Historic Preservation Award in the Preservation Stewardship category to the Bainbridge Island Historical Society, recognizing "its multi-year effort to preserve the 1935 WPA-built Boy Scout Lodge called Yeomalt Cabin." Team Yeomalt and the Park District were partners in that preservation effort alongside the Historical Society.
 
-## Contemporary Significance
+## Camp Yeomalt Cabin Today
 
-Today, the 1,200-square-foot cabin accommodates up to 50 people and is available for public rental through the Bainbridge Island Metro Park & Recreation District. Visitors still gather around that magnificent stone fireplace beneath the open beam ceiling. The small performance stage hosts events, while the outdoor patio fireplace evokes memories of countless campfires past.
-
-The Camp Yeomalt Cabin connects us across time to the desperate Depression-era workers who built it, the scouts who grew up here, the soldiers stationed here during wartime, and the preservationists who refused to let it die. It stands as a living monument to multiple layers of Pacific Northwest history: the New Deal's promise of work and dignity, the complexities of World War II on the home front, the scouting movement that shaped young lives, and the power of community preservation.
-
-As you visit this cabin on its 3-acre woodland property with trails and historic structures, you're walking through nearly a century of Pacific Northwest history. The logs that Depression-era workers so carefully placed still stand, ready to welcome another generation to this remarkable place.
+The restored cabin covers 1,200 square feet and can hold up to 50 guests. The Bainbridge Island Park & Recreation District makes it available for public rental, set within the roughly 3-acre wooded property (3.06 acres per the National Register nomination) that surrounds it.

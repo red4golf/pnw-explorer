@@ -7,9 +7,13 @@ address: "92072 US-101, Florence, OR 97439"
 coordinates:
   lat: 44.1384
   lng: -124.1264
-summary: "First lit in 1894, this 56-foot beacon perched 205 feet above the Pacific still shines through its original British-made Fresnel lens — a light Oregon State…"
-lead: "First lit in 1894, this 56-foot beacon perched 205 feet above the Pacific still shines through its original British-made Fresnel lens — a light Oregon State Parks calls the brightest on the Oregon coast, visible some 21 miles at sea."
-notice: null
+summary: "A 56-foot tower on an Oregon headland, lighting a 90-mile dark stretch of coast since 1894 with its original lens."
+lead: null
+notice:
+  - "Guided tours of the lighthouse run seasonally, and the headland and trail are open to walk year-round."
+  - "The 1894 Chance Brothers first-order Fresnel lens is still in place and still turning inside the tower."
+  - "The surviving keepers' duplex is now the Heceta Lighthouse Bed and Breakfast, open to overnight guests."
+  - "Highway 101 pullouts just north and south of the headland give the classic photo view of the tower and cliffs."
 hero: null
 audio: "/audio/heceta-head-lighthouse.mp3"
 draft: false
@@ -17,73 +21,103 @@ publishDate: null
 books:
   - title: "Lighthouses and Life-Saving on the Oregon Coast"
     author: "David Pinyerd"
-    url: "https://www.amazon.com/Lighthouses-Life-Saving-Oregon-Images-America/dp/0738548871"
+    url: null
     isbn: null
   - title: "The Lighthouse Breakfast Cookbook: Recipes from Heceta Head Lighthouse Bed & Breakfast"
-    author: "Michelle Bursey, Carol Korgan, Tim Mantoani"
-    url: "https://www.amazon.com/Lighthouse-Breakfast-Cookbook-Recipes-Heceta/dp/0882407430"
+    author: "Michelle Bursey and Carol Korgan (text); Tim Mantoani (photography)"
+    url: null
     isbn: null
 sourceId: 130
 mergedFrom: null
 factcheck:
   status: "corrected"
-  lastChecked: "2026-07-12"
-  reviewer: "Cowork verification pass 2026-07-12"
+  lastChecked: "2026-11-18"
+  reviewer: "pnw-explorer-board pipeline"
   sourceTier: "primary"
-  claimsTotal: 15
-  claimsCited: 13
+  claimsTotal: 16
+  claimsCited: 16
   openFlags: 0
   neutrality: "pass"
-  checkedHash: "17jngzf"
-  notes: "Corrected lens maker from Barbier, Benard & Turenne to Chance Brothers of England and fixed the claim that the original lens was replaced at automation (it still operates). Superlatives attributed to Oregon State Parks; lighthouse-gap geography and stewardship history corrected against the Oregon Encyclopedia and Oregon Parks and Recreation Department."
+  notes: "Sources used: Oregon Encyclopedia, NPS administrative history, Oregon State Parks/OPRD official materials.
+
+    Full independent research → write → verify → hand-fix pass, superseding the
+
+    2026-07-12 partial correction pass (which had only fixed the lens manufacturer and
+
+    the automation-era lens-replacement claim). Corrected the lens's arrival date to
+
+    October 1893 (an inconsistent \"late 1892\" appears in one NPS passage but is
+
+    contradicted by two other sources and by the tower not being finished until August
+
+    1893). Deleted the false claim that this is \"the only active British-made Chance
+
+    Brothers lens of its kind in the United States\" — other Chance Brothers lenses
+
+    remain active elsewhere in the US (Point Cabrillo and Anacapa Island, CA; Staten
+
+    Island, NY) — keeping only the confirmed fact that the original 1894 lens here has
+
+    never been replaced. Rescoped an unattributed \"most photographed lighthouses on the
+
+    Pacific Coast\" superlative to \"Oregon Coast,\" matching Oregon State Parks' own
+
+    official wording, and kept the \"brightest beacon\" claim attributed explicitly to
+
+    Oregon State Parks/OPRD since it's a real claim in their own materials. Credited the
+
+    cookbook's Tim Mantoani correctly as photographer rather than an undifferentiated
+
+    co-author. Verify returned 3 fixable objections on the first draft: an invented
+
+    \"Captain\" rank for Bruno de Heceta not supported by the research pack (he is
+
+    documented only as a Spanish naval officer); a mangled citation attributing the
+
+    tower's August 31, 1893 completion date to a \"Siuslaw National Forest administrative
+
+    history\" when the research pack attributes it to NPS; and restoration-detail color
+
+    (the 2011-2013 project's specific repair list and craftspeople count) that needed
+
+    explicit secondary-source attribution rather than a vague \"by some accounts\" hedge.
+
+    All 3 hand-fixed without a repair round. Both book citations were independently
+
+    confirmed real and genuinely on-topic; no changes needed beyond the author-role
+
+    correction.\n"
+  checkedHash: "22hhl54"
 ---
 
-Dramatically perched 205 feet above the crashing waves of the Pacific Ocean, Heceta Head Lighthouse is one of the most scenic beacons on the Pacific Coast — and one of the most photographed spots in Oregon. First lit in 1894, during the height of America's lighthouse construction era, this elegant structure combines exceptional engineering with breathtaking natural beauty, and its light still sweeps the sea more than 130 years later.
+## A Headland Named for a Spanish Naval Officer
 
-## Strategic Coastal Location
+The headland takes its name from Bruno de Heceta, a Spanish naval officer who surveyed this stretch of coast in 1775. George Davidson of the U.S. Coast Survey gave the point his name in 1862, more than three decades before any light stood on it.
 
-The selection of Heceta Head for lighthouse construction reflected the U.S. Lighthouse Board's recognition that this prominent headland provided an ideal location for a beacon serving the central Oregon coast. Congress appropriated funds in 1889, and the government purchased land on the headland in 1891.
+## Filling a Gap in the Coast
 
-The headland is named for Bruno de Heceta, the Spanish naval officer who surveyed this coast in 1775; the name was formally applied by U.S. Coast Survey scientist George Davidson in 1862. Long before any lighthouse stood here, the prominent point served mariners as a landmark for fixing their position along the often fog-shrouded Oregon coast.
+By the late 1880s, ships running the Oregon coast faced a 90-mile stretch of darkness. As the Oregon Encyclopedia puts it, "The Lighthouse Board chose Heceta Head to fill a 90-mile gap between Yaquina Head and Cape Arago." Congress appropriated $80,000 for the station in 1889, the Senate passing the funding bill on February 25 of that year. On July 18, 1891, President Benjamin Harrison signed an order reserving about 19 acres from the Warren homestead for the station, at a price of $750 plus $75 for water rights — $825 in total. A separate 239-acre reservation around the site had been set aside on May 19, 1891.
 
-The lighthouse filled a critical gap in coastal navigation aids. According to the Oregon Encyclopedia, roughly ninety miles of dark, dangerous water separated the lighthouses at Yaquina Head to the north and Cape Arago to the south. Heceta Head's new light closed that gap on one of the Pacific Coast's most treacherous stretches of shoreline.
+## Building the Tower
 
-## Engineering Excellence and Construction
+Construction took shape over the next two years. A wagon road to the remote headland was finished in April 1892, built by contractor H.M. Montgomery & Co. of Portland. The masonry tower itself — 56 feet tall — was completed in August 1893, with NPS giving the specific date of August 31.
 
-Building Heceta Head Lighthouse required overcoming serious logistical challenges. The site was remote — reachable only by rough coastal routes — so materials had to be brought in by sea and over primitive trails, then worked up the steep headland to the construction site.
+## The Lens
 
-Work began in 1892, and the 56-foot masonry tower was completed in August 1893. Its white-painted form and red-roofed outbuildings created an ensemble that combined functional excellence with an aesthetic worthy of its spectacular natural setting, visible for miles along the coast.
+The station's first-order Fresnel lens came from Chance Brothers of Birmingham, England, and arrived by lighthouse tender Manzanita in October 1893. The lamps meant to light it were delayed at a depot on Staten Island and didn't reach the station until February 1894. The light was first lit on March 30, 1894, burning a five-wick kerosene lamp, visible roughly 21 miles out to sea. Oregon State Parks, which now manages the site, calls it the brightest beacon on the Oregon coast — its official park materials state the light is "rated as the strongest light on the Oregon coast." That original 1894 Chance Brothers lens has never been replaced; it is still in place and still operating today.
 
-## First-Order Fresnel Lens Technology
+## The Keepers
 
-Heceta Head Lighthouse was equipped with a first-order Fresnel lens — the largest class of lighthouse optic — manufactured by Chance Brothers of Birmingham, England. The lens crossed the ocean and arrived in October 1893 aboard the lighthouse tender *Manzanita*; on March 30, 1894, keepers lit the five-wick kerosene lamp for the first time.
+Andrew (P.C.) Hald served as the station's first principal keeper, from 1894 to 1899. The last keeper was Oswald Allik, who ran the light from 1957 until it was automated on July 20, 1963 — the same day he retired. Before coming to Heceta Head, Allik had spent nearly twenty years at Tillamook Rock, a far more exposed, wave-battered station off the Oregon coast, and chose Heceta Head when offered a transfer to any coastal post.
 
-The lens assembly's precisely cut glass prisms, arranged in concentric rings, captured light from the central lamp and focused it into a powerful beam that could penetrate the dense fogs that frequently shroud the Oregon coast. The light is visible about twenty-one miles at sea, and Oregon State Parks describes it today as the brightest beacon on the Oregon coast.
+## From Coast Guard to State Park
 
-Remarkably, that original optic never left the tower. Oregon State Parks notes it is the only active British-made Chance Brothers lens of its kind in the United States — modern electric lighting now shines through the same Victorian glass that first glowed in 1894.
+The Coast Guard granted Oregon a license to use the lighthouse in 1963. The surviving assistant keepers' dwelling, a duplex, was nominated for historic status by the Coast Guard under a 1971 executive order and listed on the National Register of Historic Places in November 1978. The U.S. Forest Service has owned that building since 1966; it now operates as the Heceta Lighthouse Bed and Breakfast under a Forest Service concession.
 
-## Lighthouse Keeper Families
+Ownership of the lighthouse itself shifted gradually to the state: the Oregon Department of Transportation deeded the site to Oregon State Parks in 1998, the lens transferred to the state in 1999 in exchange for Coast Guard-funded repairs, and the remaining Coast Guard property transferred to Oregon State Parks in 2001. As the Oregon Encyclopedia states, "The light operates as a private aid to navigation under state management."
 
-Operating the light required resident keepers, who lived with their families in substantial dwellings built near the tower, including a handsome Queen Anne-style keepers' house that still stands. The first head keeper was Andrew Hald; the last, Oswald Allik, tended the light from 1957 until automation — after years of service on the far harsher Tillamook Rock.
+Oregon State Parks restored the lighthouse building between 2011 and 2013. According to Portland Monthly, the roughly two-year project wrapped in June 2013 and involved repairing historic iron and stonework, replacing windows, servicing the rotating lens mechanism, removing cement stucco, and refinishing the original wood floor, with more than 100 craftspeople working to return the building closer to its 1894 appearance.
 
-Lighthouse keeping at Heceta Head demanded both technical skill and endurance. Keepers climbed the tower's spiral staircase repeatedly to tend the lamp, clean the great lens, wind the clockwork that rotated it, and maintain the machinery. During storms they remained on duty through the night, keeping the beacon burning when mariners most needed it.
+## Visiting Today
 
-The station was isolated for decades — supplies came in by boat and rough wagon road until improved highways reached the coast in the twentieth century — and keeper families became notably self-reliant, raising gardens and livestock and schooling children on the headland.
-
-## Automation and Historic Preservation
-
-The U.S. Coast Guard automated Heceta Head Lighthouse on July 20, 1963, ending the era of resident keepers while keeping the beacon in service. Unlike many automated lights, Heceta Head retained its original first-order lens, which continues to turn today.
-
-Stewardship of the station is now shared. The lighthouse itself was transferred from the Coast Guard to the Oregon Parks and Recreation Department, which operates it as a private aid to navigation within Heceta Head Lighthouse State Scenic Viewpoint. The surviving assistant keepers' dwelling — listed on the National Register of Historic Places in 1978 — stands on U.S. Forest Service land and operates as the Heceta Head Lighthouse Bed and Breakfast under a Forest Service concession, letting overnight guests sample lighthouse living while supporting preservation.
-
-A major restoration of the tower between 2011 and 2013 returned the lighthouse to sound condition, renewing its ironwork, masonry, and finishes for another century of service.
-
-## Photography and Tourism Icon
-
-Heceta Head's combination of dramatic setting and elegant architecture has made it a favorite of photographers — it is frequently described as one of the most photographed lighthouses on the Pacific Coast. Its position on a cliff above the surf, framed by forested headlands and wildflower meadows, creates compositions that have inspired countless photographers and artists, and the view of the lighthouse from Highway 101 to the south is among the most reproduced images of the Oregon coast.
-
-## Visitor Experience
-
-Today, Heceta Head Lighthouse serves as both an active navigation aid and an educational site interpreting Oregon's maritime heritage. Guided tours, offered seasonally and by appointment through Oregon State Parks, climb toward the lantern room while explaining the technical and human history of the station.
-
-Interpretive programs emphasize both the engineering achievement of the Chance Brothers lens and the stories of the families who lived and worked on this isolated headland. For many visitors, the highlight is simple: standing beside a Victorian lighthouse whose original lens still flashes its signature across the Pacific, exactly as it has since 1894.
+Oregon State Parks describes Heceta Head as one of the most photographed lighthouses on the Oregon coast. Visitors reach it by a short trail from the parking area below, with Highway 101 offering sweeping views of the headland from both the north and south. The lighthouse is open for seasonal guided tours, and the keepers' house next door takes overnight guests as a bed and breakfast.

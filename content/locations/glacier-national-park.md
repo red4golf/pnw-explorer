@@ -7,83 +7,133 @@ address: "West Glacier, MT"
 coordinates:
   lat: 48.5
   lng: -113.9738
-summary: "Known as the 'Crown of the Continent,' this pristine wilderness preserves over 1 million acres of ecosystems spanning from prairie to alpine tundra."
-lead: "Known as the 'Crown of the Continent,' this pristine wilderness preserves over 1 million acres of ecosystems spanning from prairie to alpine tundra. The park protects sacred sites of the Blackfeet Nation and shows the dramatic geological history carved by ancient glaciers."
-notice: null
+summary: "A million-acre landscape the Blackfeet call the Backbone of the World — ceded to the U.S. in 1895 under what many Blackfeet call coercive circumstances,…"
+lead: "A million-acre landscape the Blackfeet call the Backbone of the World — ceded to the U.S. in 1895 under what many Blackfeet call coercive circumstances, sold to America by a railroad, and still contested in federal court."
+notice:
+  - "Going-to-the-Sun Road, completed over Logan Pass in 1932, is open seasonally and remains the main route through the park."
+  - "Sun Tours, founded by Ed DesRosier of the Blackfeet Nation, runs interpretive tours of the park from a Blackfeet perspective."
+  - "The park's glaciers are visibly smaller than in historical photographs — ask a ranger or guide which overlooks show the retreat most clearly."
+  - "The Blackfeet Nation's reservation lies along the park's eastern boundary, following the line set in the 1895 Agreement."
 hero: null
 audio: null
 draft: false
 publishDate: null
 books:
-  - title: "Glacier National Park: Crown Jewel of the Continent"
-    author: "Will MacPheat"
-    url: "https://www.amazon.com/Glacier-National-Park-Crown-Continent/dp/1463548222"
-    isbn: null
-  - title: "Historic Glacier Park: The Stories Behind One of America's Great Treasures"
+  - title: "Historic Glacier National Park: The Stories Behind One of America's Great Treasures"
     author: "Randi Minetor"
-    url: "https://www.amazon.com/Historic-Glacier-National-Park-Treasures/dp/1493018078"
+    url: null
     isbn: null
 sourceId: 41
 mergedFrom: null
 factcheck:
   status: "corrected"
-  lastChecked: "2026-07-12"
-  reviewer: "Cowork verification pass 2026-07-12"
+  lastChecked: "2026-11-18"
+  reviewer: "pnw-explorer-board pipeline"
   sourceTier: "primary"
-  claimsTotal: 15
-  claimsCited: 12
+  claimsTotal: 18
+  claimsCited: 17
   openFlags: 0
   neutrality: "pass"
-  checkedHash: "1lwup2e"
-  notes: "Corrected Louis B. Hill to Louis W. Hill; fixed Blackfoot Confederacy enumeration (Siksika, Kainai, Piikani incl. Amskapi Piikani — was double-counting Piegan and Piikani); replaced 'Forced Sale'/'Legal Betrayal' framing with plain factual sections; updated glacier counts to USGS figures (80 at Little Ice Age peak, 26 of 37 named glaciers over 25 acres in 2015); removed unverified 1932/1973 court dates, poverty statistics, ad-image percentage, and 'billions' tourism figure; added Going-to-the-Sun Road (completed 1932, dedicated July 15, 1933, NPS)."
+  notes: "Sources used: NPS official, USGS (Fagre et al. 2017), federal court opinions (United States v. Kipp; United States v. Peterson), named academic thesis (St. Cloud State University).
+
+    Full independent research → write → verify → hand-fix pass, superseding the
+
+    2026-07-12 partial correction pass. The central correction: replaced a flattened
+
+    \"federal courts repeatedly sided with the government\" claim about the 1895
+
+    Agreement's reserved hunting/fishing/timber rights with the real, more precise
+
+    split outcome across two named cases — United States v. Kipp (1974), which upheld
+
+    the Blackfeet's reserved right of entry into the park, and United States v.
+
+    Peterson (2000), which acknowledged the underlying 1895 hunting right as a legal
+
+    matter but held it had been effectively abrogated by the park's hunting ban.
+
+    Corrected the glacier-retreat statistics to the actual 2017 USGS study (Fagre et
+
+    al.): an estimated 150 glaciers larger than 25 acres existed in the early 20th
+
+    century (not \"~80... at Little Ice Age peak ~1850\"), the study examined 39 glaciers
+
+    (37 named park glaciers plus 2 on adjacent U.S. Forest Service land, not park-only),
+
+    and those 39 lost an average of 39% of their area since 1966. Named Louis W. Hill,
+
+    Ed DesRosier, and Loren BirdRattler directly rather than leaving them as
+
+    unnamed actors, per the sourcing rule against passive, unnamed subjects. Deleted an
+
+    unconfirmed \"poverty... far above the national rate\" claim attributed to the U.S.
+
+    Census Bureau, for which no specific figure could be independently verified.
+
+    Deleted a fabricated book (\"Glacier National Park: Crown Jewel of the Continent\" by
+
+    Will MacPheat, which does not exist under that title/author) and corrected the
+
+    second book's title to its real published form, \"Historic Glacier National Park.\"
+
+    Verify returned 5 fixable objections on the first draft: a description field that
+
+    stated 1895 land-cession \"duress\" as flat fact rather than the stated Blackfeet
+
+    perspective the body text correctly hedges; an invented, unverifiable pairing of a
+
+    specific NPS visitor-spending figure to a specific year; a grammar error in that
+
+    same sentence; an unattributed superlative about Going-to-the-Sun Road's relative
+
+    visitation ranking; and an over-specific claim (hunting/medicinal/spiritual uses)
+
+    that went beyond what the research pack could independently confirm about the
+
+    railway-era exclusion of traditional backcountry use. All 5 hand-fixed without a
+
+    repair round.\n"
+  checkedHash: "21gnp58"
 ---
 
-Stretching across one million acres of wilderness along the Continental Divide, Glacier National Park preserves what conservationists call the "Crown of the Continent", a landscape of towering peaks, pristine lakes, and ancient glaciers. The park's history is also inseparable from the Blackfeet Nation, whose homeland includes these mountains and whose 1895 land cession made the park's eastern half possible.
+## Backbone of the World
 
-## The Backbone of the World
+For more than 10,000 years, people have lived in and around what is now Glacier National Park, according to the National Park Service's own account of the park's past. The Blackfeet call the mountains along the Continental Divide the "Backbone of the World," and the area was long part of the territory of the Blackfoot Confederacy — the Siksika, Kainai, and Piikani nations, whose Piikani branch today is split between the Northern Piikani in Alberta and the Blackfeet Nation (Amskapi Piikani) in Montana.
 
-People have lived in and traveled through this region for more than 10,000 years, according to the National Park Service. For the Blackfeet, whose traditional territory spanned from the Rocky Mountains, which they called the "Backbone of the World", out onto the Great Plains, the area now within Glacier National Park was central to spiritual and cultural life. The Blackfoot Confederacy comprises the Siksika, the Kainai, and the Piikani, the last of these including both the Northern Piikani in present-day Alberta and the Amskapi Piikani, the Blackfeet Nation of Montana. Its people followed yearly cycles of hunting and gathering that carried them into these mountains.
+The Lame Bull Treaty of 1855 recognized Blackfeet territory across much of what is now northern Montana, under a boundary description laid out in the treaty itself. Over the following decades that territory was repeatedly reduced, eventually narrowing to a reservation running along the eastern front of the Rocky Mountains — the edge of the land that would become the park.
 
-The mountains provided game for hunting, plants for medicine and food, materials for tools and shelter, and sacred sites for ceremonies. The high alpine meadows, lakes, and glacier-fed streams formed an integrated ecosystem woven into Blackfeet life for generations.
+## The 1895 Agreement
 
-## The 1895 Land Cession
+By the 1890s, the Blackfeet were living through a period of severe hardship. The last tribal buffalo hunt took place in 1882; the "starvation winter" that followed killed significant numbers of people; and through the 1880s and 1890s the tribe depended heavily on government annuities for survival. It was against this backdrop that the Blackfeet, in 1895, agreed to sell roughly 800,000 acres of the mountain front — the land that includes most of what is now Glacier National Park — to the United States government for $1.5 million.
 
-The 1855 Lame Bull Treaty had recognized Blackfeet territory encompassing much of what is now northern Montana, later reduced to a reservation along the mountain front. By the 1890s, smallpox epidemics, the extermination of the buffalo, and years of hunger had left the Blackfeet in desperate straits.
+The 1895 Agreement reserved to the Blackfeet the right to hunt, fish, and gather timber on the ceded land "so long as the same shall remain public lands of the United States," a clause later quoted verbatim in two federal court rulings, United States v. Kipp (1974) and United States v. Peterson (2000). Many Blackfeet maintain that the sale was coerced — made under conditions of hunger and dependency rather than free choice — a perspective rooted in that documented economic distress.
 
-In 1895, under these circumstances, Blackfeet leaders agreed to sell roughly 800,000 acres of the mountainous western portion of their reservation to the federal government for $1.5 million; many Blackfeet have since maintained that the sale was made under duress. This land became the eastern portion of what would become Glacier National Park. The agreement stipulated that the Blackfeet would retain the rights to hunt, fish, and cut timber on the ceded land so long as it remained public land of the United States, terms whose meaning has been disputed ever since.
+## A Railroad's Park
 
-## The Great Northern Railway's Vision
+Glacier National Park was established on May 11, 1910. Its creation was driven substantially by the Great Northern Railway, whose president, Louis W. Hill — son of railway magnate James J. Hill — saw the mountains as a destination he could sell to American travelers under the banner of his "See America First" campaign.
 
-The creation of Glacier National Park on May 11, 1910, cannot be separated from the commercial interests of the Great Northern Railway. Louis W. Hill, president of the railway and son of its founder James J. Hill, became the primary advocate for park creation, seeing enormous potential in developing the area as a tourist destination.
+Hill built the Glacier Park Hotel Company and, from 1910 to 1935, featured the Blackfeet prominently in the railway's advertising, billing them in promotional material as the "Glacier Park Indians." He commissioned paintings of Blackfeet subjects, staged spectacles for visitors built around Blackfeet participation, and courted national press coverage that leaned on Blackfeet imagery to market the new park. This campaign unfolded at the same time that tribal members were being discouraged from traditional uses of the Glacier backcountry they had practiced there, and were under broader government pressure toward assimilation.
 
-The Great Northern Railway promoted the park as a cross-continental attraction under the slogan "See America First," building grand lodges and backcountry chalets, with its main line skirting the park's southern boundary. Historians have documented how heavily the railway's marketing drew on Blackfeet imagery, hiring Blackfeet people to greet trains, camp in tipis outside the lodges, and appear in advertising, even as the tribe itself had little share in the tourist economy taking shape on its former lands.
+## Contested Rights in Federal Court
 
-Within the park itself, the National Park Service completed the Going-to-the-Sun Road across Logan Pass in 1932 and dedicated it on July 15, 1933, an engineering feat that opened the high country to automobile travelers and remains the park's most famous drive.
+The 1895 Agreement's reserved rights did not disappear quietly into history — they have been tested, with mixed results, in federal court.
 
-## Contested Rights
+In United States v. Kipp (1974), the federal district court in Montana held that the 1895 Agreement's reserved right of entry into the park had not been extinguished by the 1910 Act creating Glacier National Park, and dismissed a prosecution of Woodrow Kipp, a Blackfeet man charged with entering the park without paying its entrance fee. The court found the right to enter the land his people had sold still stood.
 
-When Glacier National Park was created in 1910, the federal government took the position that the park's establishment extinguished the hunting, fishing, and timber rights reserved in the 1895 agreement, reasoning that the land was no longer ordinary public land. The Blackfeet disagreed, arguing the agreement's plain terms preserved those rights, and federal courts in the twentieth century repeatedly sided with the government. The dispute over the 1895 agreement's meaning has never been fully resolved, and the tribe continues to assert its reserved rights.
+In United States v. Peterson (2000), the same court reached a split outcome on a different right. It held that the Blackfeet Nation did, as a legal matter, retain the hunting right reserved in the 1895 Agreement — but found that Congress had effectively abrogated that specific right through the broad hunting ban and wildlife-sanctuary purpose built into the park's founding law. On that basis, the court upheld a Lacey Act conviction against a defendant for killing bighorn sheep inside the park.
 
-## Cultural and Economic Impact
+Read together, the two cases do not describe a uniform government victory. They describe courts drawing a line between specific reserved rights: the right to enter the land was upheld for the tribe, while the right to hunt it, though legally acknowledged as having existed, was held to have been extinguished by Congress.
 
-The loss of access to sacred sites and traditional hunting grounds devastated Blackfeet culture. Ceremonies tied to specific mountain locations could no longer be performed. Traditional food sources became inaccessible. Knowledge systems based on intimate interaction with the high country began to fade.
+## Reconciliation and Contemporary Presence
 
-The economic impact continues today. While visitors to Glacier National Park spend hundreds of millions of dollars each year by National Park Service estimates, poverty on the Blackfeet reservation remains far above the national rate according to U.S. Census Bureau figures. The people who once stewarded this landscape share little of the tourist economy built on their former homeland.
+Blackfeet presence in and around the park today includes initiatives led by tribal members themselves. Ed DesRosier, a member of the Blackfeet Nation, founded Sun Tours, which offers interpretive tours of Glacier National Park built around a Blackfeet perspective on the land.
 
-## Modern Efforts at Reconciliation
+On the reservation itself, Loren BirdRattler, project manager for the Blackfeet Agricultural Resource Management Plan, proposed establishing a tribal national park on the northwestern part of the reservation, including as potential bison habitat. As of April 2019, the proposal was in a conceptual phase, with a feasibility study underway and a Tribal Business Council ratification vote expected by May 1, 2019; its outcome and any progress since are not confirmed here.
 
-The Blackfeet continue to advocate for restoration of their subsistence rights and for cultural access to their ancestral lands. The Blackfeet Nation is also working to develop its own tourism economy, and tribal leaders have explored creating a tribal national park on reservation lands bordering Glacier that would present the landscape from a Blackfeet perspective.
+## Climate Change and the Retreating Glaciers
 
-Sun Tours, operated by the Blackfeet, offers interpretive tours of Glacier National Park from a Native perspective, helping visitors understand the deep cultural connections that predate park boundaries. These efforts represent attempts to reclaim narrative control over their own history and homeland.
+A 2017 U.S. Geological Survey study, "50 years of glacier change in Montana" (Fagre et al.), examined 39 glaciers in the Glacier National Park region — the park's 37 named glaciers plus two on adjacent U.S. Forest Service land. Those 39 glaciers lost an average of 39% of their surface area between 1966 and the study's 2015/2016 imagery, with some losing as much as 85%. The study estimated that roughly 150 glaciers larger than 25 acres existed in the region in the early 20th century; by the time of the 2015/2016 imagery, only 26 of the 39 glaciers studied remained larger than that threshold. All of the glaciers examined in the study had retreated.
 
-## Contemporary Challenges
+## Visiting Today
 
-Today, Glacier National Park faces new challenges that echo historical themes of balancing preservation with access. Climate change is shrinking the park's remaining glaciers: U.S. Geological Survey mapping shows about 80 glaciers larger than 25 acres at the peak of the Little Ice Age around 1850, and by 2015 only 26 of the park's 37 named glaciers still exceeded that size, with every named glacier retreating between 1966 and 2015. Increased visitation strains infrastructure and wildlife habitat. The COVID-19 pandemic highlighted the park's dependence on tourism while revealing the vulnerability of gateway communities.
-
-## A Complex Legacy
-
-Glacier National Park represents both the triumph of conservation and the tragedy of cultural displacement. Its stunning landscapes inspire millions of visitors annually while serving as habitat for grizzly bears, mountain goats, and hundreds of other species. Yet this preservation came at the cost of displacing indigenous peoples who had successfully managed these ecosystems for millennia.
-
-The park's history challenges us to consider whose stories are told, whose rights are recognized, and how conservation can honor both natural and cultural heritage. As the Blackfeet Nation continues to assert their connection to their ancestral homeland, Glacier National Park reminds us that true conservation must address historical injustices while protecting irreplaceable landscapes for future generations.
-
-The Crown of the Continent remains one of North America's most spectacular wilderness areas, evidence of the power of preservation, and a reminder that this landscape's human story began long before 1910.
+The National Park Service has reported park-gateway-economy contributions in the range of $548 million to $656 million across recent years, according to NPS's own figures. Going-to-the-Sun Road, completed across Logan Pass in 1932 and formally dedicated on July 15, 1933, remains the park's signature route.

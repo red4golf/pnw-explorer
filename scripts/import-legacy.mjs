@@ -48,7 +48,11 @@ const normaliseSlug = (slug) =>
   slug.toLowerCase().replace(/[^a-z0-9-]+/g, '-').replace(/-{2,}/g, '-').replace(/^-|-$/g, '');
 
 function splitSentences(text) {
-  return text.split(/(?<=[.!?])\s+/).filter(Boolean);
+  // A full stop is not always the end of a sentence. Splitting on every one cut
+  // Glacier's summary off at "ceded to the U.S.", which says something else.
+  return text
+    .split(/(?<=[.!?])(?<!\b(?:[A-Z]|Mt|St|Ft|Dr|Capt|Lt|Gen|Col)\.)\s+(?=["“'(]?[A-Z])/)
+    .filter(Boolean);
 }
 
 /**
