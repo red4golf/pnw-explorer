@@ -81,7 +81,7 @@ factcheck:
     research via BlackPast), not settled fact. Both book citations independently
 
     verified as real and on-topic.\n"
-  checkedHash: "15vcb33"
+  checkedHash: "1qclhht"
 ---
 
 ## Founding

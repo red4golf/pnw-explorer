@@ -18,11 +18,19 @@
  *   4. The duplicate leading H1 is stripped from each body — the page template
  *      already renders the title, so every legacy page shipped two H1s.
  *
- * Usage:  node scripts/import-legacy.mjs [--source <path>] [--dry-run]
+ * Verification fingerprints are calculated here, from the legacy repo's git
+ * history: the text as it stood in the first commit that carried the current
+ * fact-check record. Edit an entry without checking it again and its badge
+ * drops. The checkedHash values stored in the legacy files are not usable (many
+ * are placeholders) and only serve to tell one check from the next.
+ *
+ * Usage:  node scripts/import-legacy.mjs [--source <path>] [--history <repo>] [--dry-run]
  */
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync, cpSync, statSync } from 'node:fs';
 import path from 'node:path';
+import { execFileSync } from 'node:child_process';
 import { parse as parseYaml, stringify as stringifyYaml } from 'yaml';
+import { entryFingerprint } from '../src/lib/fingerprint.mjs';
 
 const args = process.argv.slice(2);
 const flag = (name, fallback = null) => {
@@ -32,6 +40,9 @@ const flag = (name, fallback = null) => {
 const DRY = args.includes('--dry-run');
 
 const SOURCE = flag('source', 'C:/DEV/Projects/PNWHistoricalExplorer');
+// The git repo that records when each check happened. Separate from --source so
+// the source can be a plain export of one commit.
+const HISTORY = flag('history', 'C:/DEV/Projects/PNWHistoricalExplorer');
 const ROOT = path.resolve(import.meta.dirname, '..');
 const SRC_CONTENT = path.join(SOURCE, 'src/content/locations');
 const OUT_CONTENT = path.join(ROOT, 'content/locations');
@@ -107,6 +118,62 @@ function buildHero(heroImage, title, category, slug) {
   };
 }
 
+// --- Verification fingerprints ----------------------------------------------
+
+const noticeOf = (fm) => (Array.isArray(fm.notice) && fm.notice.length >= 1 ? fm.notice : null);
+
+/** What makes one fact-check record different from the next. */
+const checkIdentity = (fc) =>
+  JSON.stringify([fc?.status, fc?.lastChecked, fc?.checkedHash, fc?.claimsTotal, fc?.claimsCited]);
+
+// --no-optional-locks: reading history must not touch the legacy repo's index.
+const git = (...a) =>
+  execFileSync('git', ['--no-optional-locks', '-C', HISTORY, ...a], {
+    encoding: 'utf8',
+    maxBuffer: 64 * 1024 * 1024,
+    stdio: ['ignore', 'pipe', 'ignore'],
+  });
+
+function parseEntry(raw) {
+  const m = /^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/.exec(raw);
+  if (!m) return null;
+  try {
+    return { fm: parseYaml(m[1]), body: stripLeadingH1(m[2].replace(/\r\n/g, '\n').trim(), true) };
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Fingerprint of the text that was checked, or a value that can never match if
+ * the record is not committed yet — no badge is better than a guessed one.
+ */
+function checkedFingerprint(file, record, slug) {
+  const rel = `src/content/locations/${file}`;
+  const wanted = checkIdentity(record);
+  let checked = null;
+  for (const commit of git('log', '--format=%H', '--', rel).split('\n').filter(Boolean)) {
+    let entry = null;
+    try {
+      entry = parseEntry(git('show', `${commit}:${rel}`));
+    } catch {
+      /* deleted in this commit */
+    }
+    if (!entry || checkIdentity(entry.fm.factcheck) !== wanted) break;
+    checked = entry;
+  }
+  if (!checked) {
+    report.warnings.push(`${slug}: fact-check is not committed, so no badge until it is`);
+    return 'not-committed';
+  }
+  return entryFingerprint({
+    title: checked.fm.title,
+    summary: String(checked.fm.description ?? '').trim().replace(/\s+/g, ' '),
+    notice: noticeOf(checked.fm),
+    body: checked.body,
+  });
+}
+
 /** Coerce a legacy factcheck record into one the new refinements will accept. */
 function normaliseFactcheck(fc, slug) {
   if (!fc || typeof fc !== 'object') return undefined;
@@ -134,9 +201,9 @@ function normaliseFactcheck(fc, slug) {
  * keeping the body's own H1 shipped two on every page — an accessibility defect
  * and a duplicated signal to search engines.
  */
-function stripLeadingH1(body) {
+function stripLeadingH1(body, quiet = false) {
   const stripped = body.replace(/^\s*#\s+[^\n]+\n+/, '');
-  if (stripped !== body) report.strippedH1++;
+  if (stripped !== body && !quiet) report.strippedH1++;
   return stripped;
 }
 
@@ -193,7 +260,7 @@ for (const file of files) {
     coordinates: { lat: fm.coordinates?.lat, lng: fm.coordinates?.lng },
     summary,
     lead,
-    notice: Array.isArray(fm.notice) && fm.notice.length >= 1 ? fm.notice : null,
+    notice: noticeOf(fm),
     hero: buildHero(fm.heroImage, fm.title, fm.category, slug),
     audio: fm.audio ?? null,
     draft: fm.draft ?? false,
@@ -211,7 +278,12 @@ for (const file of files) {
   };
 
   const fc = normaliseFactcheck(fm.factcheck, slug);
-  if (fc) out.factcheck = fc;
+  if (fc) {
+    if (['verified', 'corrected'].includes(fc.status)) {
+      fc.checkedHash = checkedFingerprint(file, fm.factcheck, slug);
+    }
+    out.factcheck = fc;
+  }
 
   const yamlText = stringifyYaml(out, { lineWidth: 0, defaultStringType: 'QUOTE_DOUBLE', defaultKeyType: 'PLAIN' });
   const contents = `---\n${yamlText}---\n\n${body}\n`;

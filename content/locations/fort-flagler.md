@@ -40,7 +40,7 @@ factcheck:
   openFlags: 0
   neutrality: "pass"
   notes: "Removed unsupported claims that Fort Flagler pioneered national coast-artillery innovations and informed nationwide battery design. Corrected battery details (Wilhelm's 12-inch guns were the heaviest, not rapid-fire; Rawlins was not the most powerful battery). WWI removals: twelve pieces per HistoryLink 7524. WWII role was amphibious training per WA State Parks. State park date corrected: acquired in parcels 1957-1962, opened 1960 (WA State Parks, HistoryLink) - not 1955. Sources: HistoryLink 7524, parks.wa.gov."
-  checkedHash: "8hdjro"
+  checkedHash: "1h25it2"
 ---
 
 ## A Corner of the Triangle of Fire

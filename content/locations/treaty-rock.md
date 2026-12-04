@@ -39,7 +39,7 @@ factcheck:
   claimsCited: 18
   openFlags: 0
   neutrality: "pass"
-  checkedHash: "1ai9b5n"
+  checkedHash: "idx90k"
   notes: "Entry previously conflated the Point No Point treaty grounds (Kitsap Peninsula, WA) with the separate Treaty Rock in Post Falls, Idaho, and misplaced the site on the Olympic Peninsula. Rewritten to describe Point No Point only, matching the entry's coordinates (47.9119, -122.5264, near Hansville). Sources: HistoryLink File 5637; WA Governor's Office of Indian Affairs treaty text; Port Gamble S'Klallam Tribe; Museum of North Idaho (name note)."
 ---
 

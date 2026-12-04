@@ -34,7 +34,7 @@ factcheck:
   claimsCited: 14
   openFlags: 0
   neutrality: "pass"
-  checkedHash: "qwo8p6"
+  checkedHash: "8f35co"
   notes: "Corrected treaty history: 1855 Treaty with the Tribes of Middle Oregon covered Wasco and Warm Springs (Sahaptin) bands only; Paiute settlement began 1879 after the Bannock War (warmsprings-nsn.gov). Removed invented Ichishkíin etymology for 'Warm Springs.' Added verified museum facts (opened March 13, 1993; $7.6M; 25,000 sq ft; Oregon's first tribal museum, per the museum). Superlatives attributed or removed."
 ---
 

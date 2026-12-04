@@ -38,6 +38,7 @@ factcheck:
   openFlags: 0
   neutrality: "pass"
   notes: "Re-researched and rewritten 2026-08-23. Verifier verdict: publishable."
+  checkedHash: "9dv75u"
 ---
 
 Pike Place Market stands in Seattle. It opened on August 17, 1907. Produce prices ran high, and shoppers blamed the commission houses that stood between the farm and the table. The City Council answered. It let farmers sell straight to the public and cut out the middlemen. Councilman Thomas P. Revelle wrote the ordinance. It passed on August 5, 1907, and named Pike Place as the site.

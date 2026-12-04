@@ -43,6 +43,7 @@ factcheck:
   openFlags: 0
   neutrality: "pass"
   notes: "Re-researched and rewritten 2026-08-23. Verifier verdict: publishable."
+  checkedHash: "i7yeh4"
 ---
 
 The dam spans the Columbia River between Oregon and Washington. Water drops through the spillway. Salmon climb the fish ladders past the viewing windows, and the powerhouses turn the river into current. The structure crosses two channels. Bradford and Cascades Islands divide them. The U.S. Army Corps of Engineers puts the dam's length at about 2,477 feet.

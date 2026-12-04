@@ -43,6 +43,7 @@ factcheck:
   openFlags: 0
   neutrality: "pass"
   notes: "Full rewrite via pnw-explorer-board pipeline. Repair round left two objections, both about causal precision (the description tying the 1,300-foot elevation loss to the blast alone rather than the landslide, and the death toll's placement implying the blast alone was responsible) — hand-fixed directly against the pack rather than spending a third paid agent round."
+  checkedHash: "s0fzxk"
 ---
 
 Mount St. Helens sits in southwest Washington, a mountain with about 1,300 feet less summit than it had in 1980. At 8:32 a.m. on May 18, 1980, a magnitude 5.1 earthquake destabilized the volcano's bulging north flank, which collapsed in a massive landslide, and the elevation fell from 9,677 feet to roughly 8,364 feet within weeks. Fifty-seven people died that day.

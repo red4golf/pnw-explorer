@@ -34,7 +34,7 @@ factcheck:
   claimsCited: 13
   openFlags: 0
   neutrality: "pass"
-  checkedHash: "192ozme"
+  checkedHash: "vfav9i"
   notes: "Reframed from asserting a kidnapping-tunnel network as fact. Per Richard Engeman's Oregon Encyclopedia article 'Shanghaiing in Portland and the Shanghai Tunnels Myth' (editorially reviewed): shanghaiing/crimping was real in Portland, but historians have found no evidence of a tunnel network or of basement passages used for kidnapping; existing passages served merchandise movement and exits from gambling/prostitution houses; the tunnel legend arose in the 1970s (tours from 1979), seeded by Stewart Holbrook's romanticized 1933 newspaper series. Bunko Kelly facts vs. legends corrected per Finn J.D. John's Offbeat Oregon two-part investigation: real crimp, 1894 murder conviction (George Sayres), 13 years in prison, pardoned; cigar-store-Indian and formaldehyde-corpses tales trace to Spider Johnson via Holbrook and are unverified legend. Removed: 'archaeological evidence confirms tunnels used for moving people,' trapdoor-to-tunnel claims stated as fact, '3,000 men' figure stated as fact, and the claim that tunnels were sealed at WWII ending the practice."
 ---
 

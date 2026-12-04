@@ -39,6 +39,7 @@ factcheck:
   openFlags: 0
   neutrality: "pass"
   notes: "Re-researched and rewritten 2026-08-23. Verifier verdict: publishable."
+  checkedHash: "1dnl2dr"
 ---
 
 Bald Mountain rises above Ketchum, Idaho, in the Wood River Valley of central Idaho. Locals call it Baldy. It belongs to the Smoky Mountains. Averell Harriman built a resort at its foot in 1936. Harriman chaired the board of the Union Pacific Railroad. He wanted to boost the railroad's passenger traffic during the Great Depression. A winter destination in the West could bring travelers to Idaho. The resort's own history and SAH Archipedia call it America's first destination ski resort.

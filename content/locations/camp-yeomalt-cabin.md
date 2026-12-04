@@ -64,7 +64,7 @@ factcheck:
     and celebrations\" — generalized to \"available for public rental\"). No book citation
 
     was found for this property in research; `books: []` is the correct, honest outcome.\n"
-  checkedHash: "18cyc66"
+  checkedHash: "1248h6q"
 ---
 
 ## WPA Origins

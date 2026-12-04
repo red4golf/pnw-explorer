@@ -31,6 +31,7 @@ factcheck:
   openFlags: 0
   neutrality: "pass"
   notes: "Rewritten from the 1977 and 2008 National Register nominations, the 2025 USCG Light List and WSDOT ferry statistics. Tower height left unresolved on purpose — the two federal forms disagree."
+  checkedHash: "q1wdnn"
 ---
 
 The light station sits on Mukilteo Point at the edge of Possession Sound, on 1.46 acres. Nobody ever lived in the tower. Congress appropriated $22,000 on January 9, 1903, the Light House Service began building in 1905 and finished in eight months, and the lamp first burned on March 1, 1906 — five years before the first passenger ferry ran to Whidbey Island.

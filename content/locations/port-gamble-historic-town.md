@@ -69,7 +69,7 @@ factcheck:
     sourcing is secondary (casualty figures, \"first U.S. Navy casualty\" framing), per
 
     the research pack.\n"
-  checkedHash: "16pgh20"
+  checkedHash: "oky3la"
 ---
 
 ## Founding

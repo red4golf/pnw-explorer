@@ -39,7 +39,7 @@ factcheck:
   openFlags: 0
   neutrality: "pass"
   notes: "Cut unsourced comparative claim that Walla Walla's small-winery community is unlike 'corporate-dominated' regions elsewhere — reframed as attributed, hedged language ('winemakers have described,' 'many in the industry credit'). Corrected terroir claim from three to four principal soil types (basalt bedrock, wind-blown loess, windblown silt, ancient flood deposits), attributed to the Walla Walla Valley Wine Alliance. Corrected elevation range from '1,000-2,000 feet' to the accurate 'roughly 400 to 2,000 feet.' Reframed the unverified 1880s wheat superlative ('one of the world's major wheat-producing regions') to 'a significant regional wheat producer.' Both cited books (Gregutt; Walker) independently confirmed real and on-topic, unchanged. Verify pass caught two residual unattributed claims (an unranked 'more notable... transformation' framing in the intro, and a vague 'often cited as an example' appeal-to-authority in the closing section) — both hand-fixed by removing the unsupported comparison/attribution rather than spending a third paid agent round. Added notice field and tightened description; no prior factcheck block existed."
-  checkedHash: "3xw92wl"
+  checkedHash: "12a4fgb"
 ---
 
 Standing in the rolling hills of the Walla Walla Valley, you're looking at a place remade more than once by the people who work its land. This region began as Native American homeland, became wheat-growing frontier, and evolved into a wine-producing region with an international reputation.

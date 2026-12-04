@@ -44,6 +44,7 @@ factcheck:
   openFlags: 0
   neutrality: "pass"
   notes: "Re-researched and rewritten 2026-08-23. Verifier verdict: publishable."
+  checkedHash: "1h8x7tw"
 ---
 
 The falls come down in two tiers. A footbridge crosses the gap between them. The Multnomah Falls Lodge sits at the base.

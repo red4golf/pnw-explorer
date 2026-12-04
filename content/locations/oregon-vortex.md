@@ -34,7 +34,7 @@ factcheck:
   claimsCited: 11
   openFlags: 0
   neutrality: "pass"
-  checkedHash: "1w5d1ld"
+  checkedHash: "yvixko"
   notes: "Reframed from asserting magnetic anomalies and physics-defying forces as real to presenting them as the attraction's claims. Verified against the Oregon Encyclopedia (editorially reviewed): opened 1930, earliest documented U.S. mystery spot; site rediscovered 1914 by prospector William McCollugh; John Litster (1886-1959) developed and promoted it; James Randi's 1998 debunking via photography and mathematics. Scientific framing supported by Shimamura & Prinzmetal, 'The Mystery Spot Illusion and Its Relation to Other Visual Illusions,' Psychological Science (1999), a peer-reviewed study of mystery-spot-type tilted-environment illusions. Removed fabricated claims of scientific teams validating magnetic anomalies, 'ongoing research,' and unexplained residual phenomena. Native American avoidance stories attributed to attraction lore."
 ---
 

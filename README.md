@@ -112,6 +112,21 @@ it was checked against. Editing the text changes the live hash, the entry flips 
 the badge disappears from the public page automatically until someone re-reviews it. A verification
 claim that outlives the words it verified is worse than no claim at all.
 
+The fingerprint covers the title, description, "What to notice" list and story, and lives in
+`src/lib/fingerprint.mjs`.
+
+**While writing happens in the legacy repo**, the importer sets `checkedHash` itself. It reads that
+repo's git history and fingerprints the text as it stood in the first commit carrying the current
+fact-check record. So:
+
+- editing a checked entry without checking it again removes its badge;
+- an uncommitted fact-check earns no badge until it is committed;
+- the check is assumed to cover whatever text was committed with it. Changes made between the check
+  and that commit cannot be detected.
+
+**Once writing moves here**, something else has to set `checkedHash` when a check is done. Nothing
+does yet.
+
 ---
 
 ## Media and R2

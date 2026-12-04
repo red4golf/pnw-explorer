@@ -31,7 +31,7 @@ factcheck:
   claimsCited: 18
   openFlags: 0
   neutrality: "pass"
-  checkedHash: "1rrvcnh"
+  checkedHash: "518cjh"
   notes: "Corrected 'matching' headstones: Bruce's is red granite (HistoryLink File 3999), Brandon's is black (Lake View Cemetery official site). Jun Fan Gung Fu Institute relocated from erroneous Capitol Hill/East Pine to 4750 University Way, University District, fall 1963 (HistoryLink). Ruby Chow's moved from Broadway to Jefferson Street (HistoryLink: 1122 Jefferson St). Linda Emery: Garfield High student, not 'from Everett'; married Aug 17, 1964 (HistoryLink). Removed 'following Lee's graduation' (he left UW without graduating). Brandon died at 28, not 'early thirties'. Removed unverifiable 'first Asian man to carry American films as a lead' superlative and wedding-reading claim for the Sheltering Sky epitaph. Sources: HistoryLink File 3999; Lake View Cemetery (lakeviewseattle.com)."
 ---
 

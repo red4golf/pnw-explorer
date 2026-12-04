@@ -34,7 +34,7 @@ factcheck:
   claimsCited: 16
   openFlags: 0
   neutrality: "pass"
-  checkedHash: "1f80i0v"
+  checkedHash: "1t6q3s8"
   notes: "Corrected falls height (was '~40 feet'; Oregon Encyclopedia documents the river dropping more than 80 feet over a half-mile of falls and rapids, with the main cataract commonly given as roughly 20 feet); corrected habitation span from '15,000 years' to the Oregon Encyclopedia's 'at least 11,000 years'; corrected settlement total to $26.9 million with tribe-by-tribe figures from the Northwest Power and Conservation Council and tied the $3,700 per-member figure to the Umatilla and Warm Springs settlements per the Oregon History Project; corrected sonar survey date (conducted 2007, released 2008, U.S. Army Corps of Engineers); removed unverified 'S'kin' village claim and 10 a.m. gate-closing time; replaced advocacy-flavored headers ('The Drowned Symphony,' 'The Day the Music Died') with plain ones; attributed 'Wall Street of the West' and 'great emporium' descriptions."
 ---
 

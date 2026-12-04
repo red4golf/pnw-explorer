@@ -39,6 +39,7 @@ factcheck:
   openFlags: 0
   neutrality: "pass"
   notes: "Re-researched and rewritten 2026-08-23. Verifier verdict: publishable."
+  checkedHash: "1ropfnc"
 ---
 
 Rye grass grows across the flat at Waiilatpu. An obelisk stands on the hill above it. West-southwest of Walla Walla, this is the ground where Marcus and Narcissa Whitman built a mission, and where Cayuse people killed them in the autumn of 1847. Waiilatpu is a Cayuse place-name. People commonly translate it "place of the rye grass." The National Park Service keeps the site today.

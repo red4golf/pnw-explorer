@@ -51,6 +51,7 @@ factcheck:
   openFlags: 0
   neutrality: "pass"
   notes: "Re-researched and rewritten 2026-08-23. Verifier verdict: publishable."
+  checkedHash: "1wcp9p0"
 ---
 
 Pioneer Square sits at the south end of downtown Seattle. The neighborhood burned in the Great Seattle Fire on June 6, 1889. Builders rebuilt it over the following years in load-bearing masonry, mostly Richardsonian Romanesque; the Pioneer Building went up between 1889 and 1891. That is the ground the gold rush landed on.

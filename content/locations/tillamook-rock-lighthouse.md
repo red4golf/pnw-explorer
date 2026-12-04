@@ -93,7 +93,7 @@ factcheck:
     outright rather than re-sourced, and the notice block's viewing guidance was
 
     generalized to drop the unconfirmed place names.\n"
-  checkedHash: "20tlk62"
+  checkedHash: "5wepvj"
 ---
 
 ## Why the Site

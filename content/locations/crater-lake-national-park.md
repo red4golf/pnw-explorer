@@ -43,6 +43,7 @@ factcheck:
   openFlags: 0
   neutrality: "pass"
   notes: "Re-researched and rewritten 2026-08-23. Verifier verdict: publishable."
+  checkedHash: "sl1jd1"
 ---
 
 The rim falls away to the water below. From the south rim you look down 1,943 feet to the water. Wizard Island rises from the water, a cinder cone built inside the caldera after the mountain fell. This is the deepest lake in the United States, in NPS's words, and the deepest volcanic lake in the world. It fills a hole where a mountain used to stand.

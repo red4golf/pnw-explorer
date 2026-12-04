@@ -40,6 +40,7 @@ factcheck:
   openFlags: 0
   neutrality: "pass"
   notes: "Re-researched and rewritten 2026-07-26. Verifier verdict: publishable. Hand-fixed 2026-08-23 (separate session, during cross-session consolidation diff-check): dropped an unattributed David H. Kinzie death date that a graded-source pass had found sourced only to non-graded specialist sites (Coast Defense Study Group / Antietam on the Web), not to any primary or peer-reviewed source, and had explicitly flagged for deletion rather than softening. See catalogue/fort-worden-battery-kinzie.md for detail."
+  checkedHash: "1ong47p"
 ---
 
 You stand on the bluff at Point Wilson, at the mouth of Admiralty Inlet. The guns are gone now. What's left is concrete: the empty pits of Battery Kinzie, where crews ran up two 12-inch guns on disappearing carriages, sent thousand-pound shells about ten miles across the inlet, and let them drop back behind the walls. The Army activated the fort on May 14, 1902.

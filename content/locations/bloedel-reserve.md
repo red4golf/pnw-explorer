@@ -34,7 +34,7 @@ factcheck:
   claimsCited: 14
   openFlags: 0
   neutrality: "pass"
-  checkedHash: "ijsfjc"
+  checkedHash: "1g63p51"
   notes: "Removed false claim that Julius Bloedel emigrated from Germany (Wisconsin native per company histories); corrected MacMillan Bloedel attribution (formed by 1951 merger, not built by Julius), acreage standardized to ~140 per Bloedel Reserve, Kubota Garden NHL claim fixed to Seattle city landmark, moss garden figures updated to Reserve's own 50+ species/1982, removed unverified NHL status and Kitsap superlative."
 ---
 

@@ -38,6 +38,7 @@ factcheck:
   openFlags: 0
   neutrality: "pass"
   notes: "Re-researched and rewritten 2026-08-23. Verifier verdict: publishable."
+  checkedHash: "1uojl4d"
 ---
 
 The prairie at American Camp runs to a bluff above the Strait of Juan de Fuca. Coast Salish people fished these waters long before any boundary line. They invented reef-net fishing in the Salish Sea, and they have lived here since time immemorial. The National Park Service consults seven Coast Salish tribes today: Lummi Nation, Swinomish, Samish Indian Nation, Jamestown S'Klallam, Tulalip, Port Gamble S'Klallam, and Lower Elwha Klallam. On this ground, two nations nearly fought over a pig.

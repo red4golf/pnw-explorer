@@ -40,6 +40,7 @@ factcheck:
   openFlags: 0
   neutrality: "pass"
   notes: "Full rewrite via pnw-explorer-board pipeline (research/write/verify/repair/re-verify). Re-verify returned needs-edit on one mechanical objection (description and intro conflated a sourced '11,000 years of occupation' figure with an unsourced implication that fishing itself spanned that whole period); hand-corrected to say 'settled'/'occupied' rather than 'fished for 11,000 years,' preserving the fishing/trading detail as a separate, still-sourced clause. Neutrality: pass."
+  checkedHash: "1yipcms"
 ---
 
 The Columbia River Gorge runs roughly 80 miles, between walls that rise as much as 4,000 feet. Congress named it a National Scenic Area in 1986. The place carries three overlapping stories. A basalt landscape was built by Miocene lava flows and scoured by Ice Age megafloods. Native peoples have occupied village sites here for more than 11,000 years, fishing and trading at Celilo Falls. In the 20th century, the Gorge became a corridor of dams and wind turbines.

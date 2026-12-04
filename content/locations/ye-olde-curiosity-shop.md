@@ -31,7 +31,7 @@ factcheck:
   claimsCited: 14
   openFlags: 0
   neutrality: "pass"
-  checkedHash: "1htjwg3"
+  checkedHash: "47huyr"
   notes: "Removed impossible claim that Princess Angeline sold baskets at the shop (she died May 31, 1896; shop opened 1899) — replaced with HistoryLink-documented trade with Native makers, particularly of Makah baskets; corrected Pier history (moved to Colman Dock/Pier 52 in 1904, to Pier 51 in 1963, to Pier 54 in 1988 per HistoryLink — was wrongly 'Pier 54 in 1963'); labeled Sylvester's 1895 Gila Bend cowboy discovery story as lore and added 2001 UW Medical Center CT findings (bullet in abdomen, evidence of deliberate preservative rather than purely natural desiccation, per Seattle Times); removed unverified guest-book names (J. Edgar Hoover, John Wayne) and unverified 'age 12 in 1946' detail about Joe James; attributed the 1933 'Seven Wonders' claim to the shop's own account; softened 'introduced totem poles to Seattle' and 'authentic' shrunken heads."
 ---
 

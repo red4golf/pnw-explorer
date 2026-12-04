@@ -47,7 +47,7 @@ factcheck:
   claimsCited: 9
   openFlags: 0
   neutrality: "pass"
-  checkedHash: "e1yhkq"
+  checkedHash: "i5qkkw"
   notes: "Temple Fay bio corrected to Temple University / Philadelphia (NPS park record + peer-reviewed obituary); Old Man House geography corrected; Suquamish and Point Elliott Treaty context retained. Port Madison Bell specifics not independently confirmed."
 ---
 

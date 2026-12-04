@@ -36,6 +36,7 @@ factcheck:
   openFlags: 2
   neutrality: "pass"
   notes: "Rebuilt from three contradictory drafts. Two disagreements left visible on purpose: the gun count (State Parks 35 vs HistoryLink 34) and the fate of the 1861 lighthouse (USCG says demolished, HistoryLink says moved and reused)."
+  checkedHash: "1208c50"
 ---
 
 Fort Casey sits on Admiralty Head, on Whidbey Island, above Admiralty Inlet. The guns are still there. Congress authorized the Secretary of War to fortify the inlet at three points on June 6, 1896, the Army bought 123 acres from Dr. John C. Kellogg for $7,200 in 1897, and by the fall of 1905 the three-fort system had cost about $7.5 million.

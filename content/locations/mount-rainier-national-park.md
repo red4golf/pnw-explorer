@@ -39,6 +39,7 @@ factcheck:
   openFlags: 0
   neutrality: "pass"
   notes: "Re-researched and rewritten 2026-08-23. Verifier verdict: publishable."
+  checkedHash: "b7abv5"
 ---
 
 From Paradise, the mountain rises to 14,410 feet. It is the highest peak in Washington and the highest volcanic peak in the contiguous United States (NPS, USGS). Stand on the south slope and it fills the sky. The visitor hub sits at about 5,400 feet. The summit is another mile and three-quarters straight up. The stored map point marks Paradise, not the summit.

@@ -44,6 +44,7 @@ factcheck:
   openFlags: 0
   neutrality: "pass"
   notes: "Re-researched and rewritten 2026-07-26. Verifier verdict: publishable."
+  checkedHash: "r0usai"
 ---
 
 Start with the wooden building. It was never meant to hold an airplane. Edward W. Heath put it up in 1909 on the bank of the Duwamish, about five miles above the river's mouth, as a shed for building boats. It ran 60 by 140 feet, part of it standing on pilings out over the water. The river wall was a set of massive double doors, and inside, the space ran clear from the dirt floor to the roof.

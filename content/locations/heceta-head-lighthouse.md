@@ -87,7 +87,7 @@ factcheck:
     confirmed real and genuinely on-topic; no changes needed beyond the author-role
 
     correction.\n"
-  checkedHash: "22hhl54"
+  checkedHash: "ungl2b"
 ---
 
 ## A Headland Named for a Spanish Naval Officer

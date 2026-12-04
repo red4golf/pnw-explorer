@@ -35,7 +35,7 @@ factcheck:
   openFlags: 0
   neutrality: "pass"
   notes: "Corrected builder of the hydroelectric plant (was 'Puget Sound Energy'; built by the Snoqualmie Falls Power Company under engineer Charles H. Baker, financed by his father William T. Baker — HistoryLink 3533; company sold in 1908 to Seattle-Tacoma Power, a PSE forerunner); dated Plant 1 correctly (construction April 1898, first power July 31, 1899); attributed 'world's first completely underground power plant' to PSE and ASCE; replaced 'Sacred Waters Under Siege'/'Industrial Invasion' advocacy framing with plain headers while keeping documented tribal significance (NRHP traditional cultural property listing, June 22, 1992, ref. 92000784, confirms 268-foot height and creation-story significance); corrected 2019 purchase details (Salish Lodge plus 45 acres bought from the Muckleshoot Tribe for $125 million, halting an approved development); removed unverified claims ('90% of flow diverted,' '1% of PSE capacity,' 'Save Snoqualmie Falls 2015 campaign,' '20,000 homes')."
-  checkedHash: "1g2a657"
+  checkedHash: "1iznovd"
 ---
 
 Thirty miles east of Seattle, the Snoqualmie River pours 268 feet over a rock ledge — roughly a hundred feet farther than Niagara's plunge — throwing up a curtain of mist you can feel from the observation deck. Snoqualmie Falls is one of Washington's most visited attractions, drawing well over 1.5 million people a year. It is also two remarkable things at once: the place of creation in Snoqualmie tribal tradition, and the site of a pioneering power plant hidden in the rock beneath the water.

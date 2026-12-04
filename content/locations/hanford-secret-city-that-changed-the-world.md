@@ -52,6 +52,7 @@ factcheck:
   openFlags: 0
   neutrality: "pass"
   notes: "Re-researched and rewritten 2026-08-23. Verifier verdict: publishable."
+  checkedHash: "dpcp18"
 ---
 
 B Reactor stands on the bank of the Columbia River, on the Hanford Site in southeastern Washington. Its concrete face rises above the sagebrush. Behind that face sits a graphite cylinder of about 1,200 tons, drilled through by 2,004 aluminum tubes. The Army Corps of Engineers chose this ground in early 1943 for the Manhattan Project. Engineers wanted three things here: hydroelectric power from Grand Coulee and Bonneville, water from the Columbia, and distance from other people. The site spread across roughly 580 to 586 square miles.

@@ -34,7 +34,7 @@ factcheck:
   claimsCited: 14
   openFlags: 0
   neutrality: "pass"
-  checkedHash: "1bel25i"
+  checkedHash: "1dvspk5"
   notes: "Removed the invented 1969 GSA demolition announcement and 1990s restoration; replaced with the documented sequence (1939 demolition authorization never funded, 1950s sale threats blocked, restoration begun 1971 and completed 1973, seismic renovation 2002-2005) per GSA and the Pioneer Courthouse Historical Society. Corrected exterior material from Indiana limestone to Bellingham and Tenino sandstone and attributed the second-oldest-courthouse superlative."
 ---
 

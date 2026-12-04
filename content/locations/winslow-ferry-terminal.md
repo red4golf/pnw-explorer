@@ -43,6 +43,7 @@ factcheck:
   openFlags: 0
   neutrality: "pass"
   notes: "Full rewrite via pnw-explorer-board pipeline. Repair round left 3 unsupported claims (an invented 'Winslow Way' street-name detail used twice, and an unsourced 'two seasons' gloss on the Eagle's brief service) plus 1 style violation (a leftover editorial flourish about incorporation timing) — hand-fixed directly rather than spending a third paid agent round. Also hand-corrected the frontmatter `period` field, which the repair round flagged as contradicting the corrected history (1887 steamer origin, 1937 car-ferry origin) but which the assembler doesn't auto-apply."
+  checkedHash: "1mblvjy"
 ---
 
 The ferry dock at Winslow sits on Eagle Harbor, on Bainbridge Island. Boats have loaded here in one form or another since the 1880s. Before there was a dock at all, James Ryan's family moved into a vacant cabin just east of the site in 1877, and the following year a neighbor named Riley Hoskinson started keeping the weather.

@@ -44,6 +44,7 @@ factcheck:
   openFlags: 0
   neutrality: "pass"
   notes: "Re-researched and rewritten 2026-08-23. Verifier verdict: publishable."
+  checkedHash: "46ponn"
 ---
 
 The deck stands about 180 feet above the water. The tide runs under it. Below, the current pushes through a narrow gap between two rock walls. Pass Island splits the crossing in two. On it, two different bridges meet. One is an arch. The other is a cantilever.

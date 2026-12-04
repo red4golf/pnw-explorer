@@ -11,6 +11,8 @@
  * text it verified, which is worse than no badge at all.
  */
 
+import { entryFingerprint } from './fingerprint.mjs';
+
 export type FactcheckStatus = 'unverified' | 'in-review' | 'verified' | 'corrected' | 'flagged';
 
 export type SourceTier = 'primary' | 'peer-reviewed' | 'secondary' | 'tribal' | 'none';
@@ -41,29 +43,12 @@ export const FACTCHECK_DEFAULT: Factcheck = {
   notes: null,
 };
 
-/**
- * Deterministic, dependency-free content hash (djb2-xor, base36).
- *
- * Must stay stable across Node versions and platforms: the hash is written into
- * content frontmatter, so a change to this function would invalidate every
- * verification record in the corpus at once.
- */
-export function contentHash(...parts: Array<string | null | undefined>): string {
-  const s = parts.filter(Boolean).join('');
-  let h = 5381;
-  for (let i = 0; i < s.length; i++) {
-    h = (((h << 5) + h) ^ s.charCodeAt(i)) >>> 0;
-  }
-  return h.toString(36);
-}
-
-/** Hash the parts of an entry that carry factual content. */
+/** Fingerprint of the text about to be shown. See fingerprint.mjs. */
 export function entryContentHash(entry: {
-  data: { title: string; description: string };
+  data: { title: string; summary: string; lead?: string | null; notice?: string[] | null };
   body?: string;
 }): string {
-  const body = (entry.body ?? '').replace(/\r\n/g, '\n').trim();
-  return contentHash(entry.data.title, entry.data.description, body);
+  return entryFingerprint({ ...entry.data, body: entry.body });
 }
 
 export type Grade = 'A' | 'B' | 'C' | 'D' | '—';

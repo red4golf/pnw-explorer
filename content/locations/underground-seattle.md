@@ -34,7 +34,7 @@ factcheck:
   claimsCited: 12
   openFlags: 0
   neutrality: "pass"
-  checkedHash: "1xz7zgx"
+  checkedHash: "1osz5wq"
   notes: "Reframed Prohibition speakeasies and opium dens from asserted fact to tour lore/popular account, with the documented vice-district context kept general. Verified via HistoryLink (editorially reviewed): Great Seattle Fire June 6, 1889 destroyed the commercial core (HistoryLink 5115); streets raised one to two stories (up to ~18 feet per Speidel bio, HistoryLink 21278); Aug 3, 1964 Seattle Times column sparked tour interest and regular tours began May 1965 (HistoryLink 3086, 21278); Speidel's Sons of the Profits (1967) and Pioneer Square National Register listing 1970/historic district 1969 advocacy. Corrected '8 to 35 feet' raise figure to HistoryLink's; corrected 'tours began 1964' to formal tours May 1965; the widely repeated '1907 sidewalk condemnation over bubonic plague fears' claim could not be confirmed in HistoryLink and is now attributed to popular/tour accounts. Removed assertions of documented 'Prohibition-era speakeasy remnants' found archaeologically."
 ---
 
