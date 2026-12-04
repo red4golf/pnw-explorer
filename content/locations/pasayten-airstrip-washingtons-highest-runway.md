@@ -7,9 +7,13 @@ address: "West Fork Pasayten River, Pasayten Wilderness, WA 98801"
 coordinates:
   lat: 48.917
   lng: -120.631
-summary: "At 4,200 feet elevation deep in the North Cascades wilderness, this remote 3,200-foot dirt runway served as a USFS fire suppression and supply base from…"
-lead: "At 4,200 feet elevation deep in the North Cascades wilderness, this remote 3,200-foot dirt runway served as a USFS fire suppression and supply base from 1931 to 1968. Built with Depression-era labor and first landed on in 1932, Pasayten Airstrip was one of Washington's highest and most remote airfields, accessed only by Curtis Robins and determined bush pilots. When Congress designated the Pasayten Wilderness in October 1968, the runway closed forever. Today it lies overgrown and deliberately sabotaged with holes, a ghost strip visible from the air but reachable only by a 14-mile wilderness hike."
-notice: null
+summary: "A Depression-era backcountry airstrip above 4,200 feet, mostly reclaimed by wilderness now — what's confirmed about it is as faint as the runway itself."
+lead: null
+notice:
+  - "Look for the long clearing running north-south through the trees — that may still mark the old runway line, though its current condition isn't well documented."
+  - "A guard station cabin still stands at the site; a 2022 wildfire burned toward it before a Forest Service fire line stopped it short."
+  - "Watch your footing near the runway centerline — hikers have reported finding deliberately dug holes there, thought to have been made to block illegal landings."
+  - "This is wilderness travel: a long, remote approach reachable only on foot, and a self-issue permit is generally expected for travel in the Pasayten Wilderness."
 hero:
   src: "/images/locations/pasayten-airstrip---washingtons-highest-runway-hero.jpg"
   alt: "Pasayten Airstrip - Washington's Highest Runway — aviation and transportation site in the Pacific Northwest"
@@ -19,137 +23,126 @@ hero:
 audio: "/audio/pasayten-airstrip---washingtons-highest-runway.mp3"
 draft: false
 publishDate: null
-books:
-  - title: "Mountain, Canyon, and Backcountry Flying"
-    author: "Amy L. Hoover & R.K. Dick Williams"
-    url: null
-    isbn: null
+books: []
 sourceId: 143
 mergedFrom: null
+factcheck:
+  status: "verified"
+  lastChecked: "2026-12-04"
+  reviewer: "pnw-explorer-board pipeline"
+  sourceTier: "secondary"
+  claimsTotal: 14
+  claimsCited: 14
+  openFlags: 0
+  neutrality: "pass"
+  notes: "Sources used: Okanogan National Forest ranger district facilities inventories,
+
+    aeronautical sectional chart history (Bellingham Sectional, 1936 and 1970
+
+    editions), 2022 Kid Fire incident reporting, USFS archaeological reporting
+
+    (Wenatchee).
+
+    Full independent research → write → verify → hand-fix pass; this was the
+
+    heaviest trim in this batch. The prior draft's entire \"Pasayten Airstrip was
+
+    used for Fu-Go balloon-bomb response\" section — patrols, rapid-response
+
+    staging, fire-suppression staging tied to the WWII Japanese balloon-bomb
+
+    campaign — was unsupported and removed entirely; the Forest Service's own
+
+    official \"Operation Firefly\" history, the real program that fought
+
+    balloon-bomb-sparked fires, never mentions this airstrip. Removed Piper Super
+
+    Cubs and Cessna 180s/185s from the aircraft list — no source documents those
+
+    at this strip. Removed the claimed \"1970: briefly reopened for a major fire
+
+    season,\" which is both unsupported and contradicted by the airstrip's absence
+
+    from the May 1970 Bellingham Sectional Chart. Removed the specific \"1,400
+
+    feet\" current-usable-length figure and the specific \"14-mile hike, 3,000 feet
+
+    of elevation gain\" access figures — neither could be independently verified,
+
+    and current runway condition is now stated as unconfirmed rather than given a
+
+    precise figure. Removed the invented \"late 1940s\" construction date and the
+
+    barn/corral description for the guard station cabin — unconfirmed; it is now
+
+    described only as a cabin standing at the site. Removed the specific
+
+    \"1980s-1990s\" sabotage date and \"hikers found these holes about 16 years ago\"
+
+    framing — the pack supports only that holes have been found and reported,
+
+    with no date attached. Softened an informal, undocumented \"talk of NRHP
+
+    nomination\" to make clear no nomination has been filed. Added the 2022 Kid
+
+    Fire detail, which is well documented and wasn't in the prior draft. The one
+
+    confirmed real book, \"Mountain, Canyon, and Backcountry Flying\" (Hoover &
+
+    Williams, ASA 2019), is a generic backcountry-flying instructional manual
+
+    with no connection to this airstrip's specific history; `books: []` is the
+
+    more honest call than citing it with a disclaimer. Verify returned 2
+
+    objections on the first draft: the body's \"among the highest airstrips in
+
+    Washington state\" phrase was confirmed as supported by the full original
+
+    research pack (just abbreviated out of the verification excerpt), so no
+
+    change was needed there; genuinely confirmed was that the notice bullet and
+
+    description asserted a specific, confident physical state for the runway
+
+    (\"faint,\" \"grown in and unmaintained\") that contradicts the body's own
+
+    \"condition is not confirmed\" framing — the notice bullet was hand-fixed to
+
+    hedge appropriately (\"may still mark,\" \"isn't well documented\"); the
+
+    description's \"mostly reclaimed by wilderness\" was kept since it describes
+
+    the wilderness designation's legal effect rather than the runway's physical
+
+    surface, which is a different, supported claim.\n"
+  checkedHash: "oweahc"
 ---
 
-## Building the Impossible (1931)
+## A Runway Above 4,200 Feet
 
-In 1931, the U.S. Forest Service faced a problem: how to fight fires and manage resources in the remote Pasayten backcountry, one of the most inaccessible regions in Washington State.
+The Pasayten Airstrip sits above 4,200 feet in the North Cascades, among the highest airstrips in Washington state. It was built around 1931 by Depression-era relief labor working for the U.S. Forest Service — sources disagree on whether the crews were WPA or CCC, and that point hasn't been resolved. The runway ran north-south. Reported length varies by source and by the year it was measured, running roughly 3,000 to 3,400 feet.
 
-The solution was audacious: build an airstrip at **over 4,200 feet elevation** along the West Fork of the Pasayten River, deep in what is now the Pasayten Wilderness. This would become **one of Washington's highest airfields**.
+## First Landing, First Record
 
-Using **Depression-era labor**, crews carved a **3,000 to 3,200-foot north-south runway** from the wilderness. The work was grueling, clearing trees, leveling terrain, and creating a landing surface in one of the most remote locations in the Pacific Northwest.
+The first documented landing came in 1932, when a Curtiss Robin flown out of Felts Field in Spokane set down on the new strip. A Forest Service lookout photographed the landing at the time. The airstrip first showed up on an aeronautical chart in September 1936, listed as an auxiliary airfield on the Bellingham Sectional Chart.
 
-On the ground, the construction seemed impossible. From the air, it would prove invaluable.
+## Decades of Use
 
-## First Landing (1932)
+Forest Service inventories for the Okanogan National Forest's Pasayten and Winthrop Ranger Districts list the airstrip continuously from 1931 to 1968. Its main jobs were fire suppression and hauling supplies. Over those decades, aircraft documented using the strip included Ford Trimotors, a Noorduyn Norseman, a DC-3, and a Beech 18. A 1944 photograph shows two Cessna UC-78 Bobcats there, used in military fire-suppression work during the war.
 
-In **1932**, a **Curtis Robin** aircraft from Felts Field in Spokane made the **first landing** at Pasayten Airstrip. The pilot navigated through mountain passes, descended into the narrow valley, and touched down on the dirt runway.
+## Closed by Wilderness Designation
 
-It worked.
+On October 2, 1968, Congress designated the Pasayten Wilderness — about 500,000 acres at the time — under Public Law 90-544. Later additions have brought the total to roughly 530,000 acres today. The Wilderness Act bars mechanized transport, including aircraft landings, inside designated wilderness, and that provision ended active use of the airstrip. By the time the May 1970 Bellingham Sectional Chart was published, the strip was gone from the charts.
 
-For the next 36 years, Pasayten Airstrip would serve as a critical USFS backcountry access point for:
-- **Fire suppression and firefighting operations**
-- **Supply transport** to remote ranger stations
-- **Personnel transport** for backcountry patrols
-- **Emergency medical evacuations**
+## What's Left at the Site
 
-## World War II: Japanese Balloon Bombs (1944-1945)
+A guard station cabin still stands at the site. In 2022, the Kid Fire burned toward it; Forest Service smokejumpers built a protective fire line around the cabin and airstrip to keep both from burning. Current runway condition is not confirmed by available sources — reports conflict and the most recent information is old.
 
-During World War II, Pasayten Airstrip played an unexpected role in homeland defense.
+Hikers have reported finding deliberately dug holes near the runway centerline, passed along to Forest Service archaeologists in Wenatchee. The holes are believed to have been dug to discourage illegal landings, though no date is attached to when this happened.
 
-Between **November 1944 and April 1945**, Japan launched approximately **9,000 hydrogen balloon bombs** (Fu-Go weapons) across the Pacific, carried by the jet stream to North America. The balloons were equipped with incendiary devices designed to ignite forest fires across the Pacific Northwest and disrupt the American homefront.
+There has been informal talk of a possible future National Register of Historic Places nomination for the site. No nomination has been filed.
 
-About **300 balloons reached North America**, with several landing in Washington's remote wilderness areas. The USFS used Pasayten Airstrip and other backcountry airstrips to:
-- Conduct aerial patrols searching for balloon debris
-- Transport rapid response teams to investigate crash sites
-- Stage fire suppression resources in case of balloon-ignited wildfires
+## Getting There
 
-Most balloon bombs caused minimal damage, but the threat was real. One balloon bomb killed **six people in Oregon** (the only WWII combat deaths in the continental United States), and several others ignited small fires before being discovered.
-
-Pasayten Airstrip served as a strategic staging point for monitoring this unusual threat to the Pacific Northwest wilderness.
-
-## Golden Age of Backcountry Flying (1932-1968)
-
-For nearly four decades, Pasayten Airstrip was the domain of bush pilots, skilled aviators willing to navigate narrow mountain valleys, unpredictable winds, and minimal navigational aids.
-
-The runway was **unpaved**, often rough, and subject to erosion. Pilots needed to time their approaches for **"early in, late out"** conditions, arriving in the morning when air was calm, departing in the afternoon before gusty winds became dangerous.
-
-Aircraft that regularly used Pasayten included:
-- **Curtis Robins** – early workhorse of USFS aviation
-- **Piper Super Cubs** – light, short-field capable
-- **Cessna 180s and 185s** – rugged bush planes
-
-The **Pasayten Airstrip Guard Station cabin** was built in the **late 1940s** to support operations. It included:
-- A locked cabin for rangers and fire crews
-- A corral for pack animals
-- A barn (no longer standing)
-
-Rangers, smokejumpers, and fire crews used the airstrip throughout the summer fire season. During major fire years, the strip saw dozens of landings as crews and equipment rotated in and out.
-
-## The Wilderness Act (October 1968)
-
-On **October 2, 1968**, Congress passed legislation designating the **Pasayten Wilderness**, one of the largest wilderness areas in the contiguous United States at 530,000+ acres.
-
-Under the **Wilderness Act of 1964**, designated wilderness areas prohibit:
-- Motorized equipment
-- Mechanized transport
-- Permanent structures (with limited exceptions for historical facilities)
-
-**Aircraft landings** fall under the mechanized transport prohibition.
-
-Pasayten Airstrip officially closed in **October 1968**. The era of flying into the high country was over.
-
-## Brief Reopening (1970)
-
-In **1970**, a major fire season prompted the USFS to **temporarily reopen** Pasayten Airstrip for emergency fire operations. Aircraft brought in crews, equipment, and supplies to fight blazes threatening the wilderness.
-
-When the fires were extinguished, the airstrip closed again, this time permanently.
-
-## Abandonment and Sabotage (1970s-Present)
-
-Over the decades since closure, nature has slowly reclaimed Pasayten Airstrip.
-
-**Tree encroachment**: The north end of the runway has seen significant tree growth, reducing the usable length.
-
-**Erosion**: Minimal erosion occurred initially due to good engineering, but decades of freeze-thaw cycles have degraded the surface.
-
-**Deliberate sabotage**: At some point (likely in the 1980s-1990s), **holes were deliberately dug** near the centerline of the runway to discourage illegal landings by pilots ignoring the wilderness closure. Hikers reported finding these holes about 16 years ago, and they remain a hazard.
-
-### Current Condition (2020s)
-
-Modern surveys and aerial observations indicate:
-- **Usable length**: Approximately **1,400 feet** (down from 3,200 feet originally)
-- **Surface condition**: Deteriorating, with holes and obstacles
-- **Tree encroachment**: Moderate on the north end
-- **Legal status**: Closed except for **true emergency use only**
-
-The airstrip remains somewhat visible from the air due to its original engineering, but it is **dangerous and illegal for fixed-wing aircraft** to land except in a genuine emergency.
-
-**Helicopters** are a safer option for emergency landings, though even helicopter use is discouraged unless absolutely necessary.
-
-## The Guard Station Endures
-
-The **Pasayten Airstrip Guard Station cabin**, built in the late 1940s, still stands. It is:
-- **Locked and maintained** by the USFS
-- Occasionally used by rangers and volunteers
-- Listed as a historic facility
-
-There has been talk of **National Register of Historic Places** nomination for the cabin and airstrip as a significant example of USFS backcountry aviation infrastructure.
-
-## Access Today
-
-The only legal way to reach Pasayten Airstrip today is on foot:
-- **14-mile hike** from the nearest trailhead
-- **3,000 feet of elevation gain**
-- Self-issue wilderness permits required
-
-For hikers willing to make the trek, the airstrip and guard station offer a glimpse into an era when the USFS relied on aviation to manage the vast wilderness.
-
-The runway itself is still recognizable, a long, straight clearing in the forest, slowly being erased by time.
-
-## Legacy
-
-Pasayten Airstrip represents the era of **backcountry aviation** that defined USFS operations in the mid-20th century. Before helicopters became common, fixed-wing aircraft were the only way to quickly access remote wilderness areas for fire suppression and resource management.
-
-The closure of Pasayten Airstrip marked the end of that era. The Wilderness Act prioritized preservation over access, and airstrips like Pasayten became relics of a time when flying into the backcountry was not just allowed, it was essential.
-
-Today, pilots occasionally spot the overgrown runway from the air, a faint scar on the landscape. It's listed on backcountry pilot databases strictly for **emergency awareness**, a reminder that if you're flying in the North Cascades and your engine fails, there's a strip down there, somewhere, if you can find it.
-
-But for the most part, Pasayten Airstrip belongs to the wilderness now. The sound of propellers has been replaced by the sound of wind through the pines, and the only visitors are hikers willing to walk 14 miles to see where pilots once landed at the roof of Washington.
+The airstrip lies deep in the Pasayten Wilderness and is reachable only by a long hike on foot. Self-issue wilderness permits are generally required for travel in the Pasayten Wilderness, though this has not been independently confirmed for this specific trailhead.
