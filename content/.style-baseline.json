@@ -28,9 +28,9 @@
       "score": 49
     },
     "bloedel-reserve": {
-      "errors": 6,
-      "warnings": 4,
-      "score": 55
+      "errors": 7,
+      "warnings": 5,
+      "score": 48
     },
     "boeing-red-barn-historic-site-former-location": {
       "errors": 18,
@@ -338,9 +338,9 @@
       "score": 56
     },
     "port-madison": {
-      "errors": 3,
-      "warnings": 2,
-      "score": 78
+      "errors": 6,
+      "warnings": 4,
+      "score": 56
     },
     "rajneeshpuram": {
       "errors": 16,
@@ -368,9 +368,9 @@
       "score": 94
     },
     "shanghai-tunnels-portland": {
-      "errors": 6,
-      "warnings": 6,
-      "score": 52
+      "errors": 7,
+      "warnings": 5,
+      "score": 48
     },
     "shasta-dam": {
       "errors": 19,
@@ -463,9 +463,9 @@
       "score": 0
     },
     "yama-village-historic-site": {
-      "errors": 6,
-      "warnings": 4,
-      "score": 56
+      "errors": 7,
+      "warnings": 5,
+      "score": 48
     },
     "yaquina-head-lighthouse": {
       "errors": 24,
