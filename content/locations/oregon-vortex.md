@@ -7,9 +7,13 @@ address: "4303 Sardine Creek Left Fork Rd, Gold Hill, OR"
 coordinates:
   lat: 42.4931
   lng: -123.0851
-summary: "Legendary roadside attraction open since 1930, where a tilted former mining shed and masterful showmanship produce optical illusions so convincing that…"
-lead: "Legendary roadside attraction open since 1930, where a tilted former mining shed and masterful showmanship produce optical illusions so convincing that visitors have argued with their own eyes for nearly a century"
-notice: null
+summary: "An old mining-camp assay house near Gold Hill reopened in 1930 as a roadside \"mystery spot,\" its tilted-cabin illusions debunked by state geologists and a…"
+lead: "An old mining-camp assay house near Gold Hill reopened in 1930 as a roadside \"mystery spot,\" its tilted-cabin illusions debunked by state geologists and a 1999 psychology study."
+notice:
+  - "Watch a ball appear to roll uphill along the cabin's floorboards."
+  - "Compare two people of equal height standing at marked spots on the platform."
+  - "Look at the tilted walls and sloped floor inside the old assay shack."
+  - "Check the posted compass and level readings near the entrance."
 hero: null
 audio: null
 draft: false
@@ -17,61 +21,91 @@ publishDate: null
 books:
   - title: "Roadside Geology of Oregon"
     author: "David D. Alt & Donald W. Hyndman"
-    url: "https://www.amazon.com/Roadside-Geology-Oregon-David-Alt/dp/0878425829"
-    isbn: null
-  - title: "Oregon Oddities: A Guide to the Curious Attractions of the Pacific Northwest"
-    author: "Mike Helm"
-    url: "https://www.amazon.com/Oregon-Oddities-Curious-Attractions-Northwest/dp/0762744421"
+    url: null
     isbn: null
 sourceId: 63
 mergedFrom: null
 factcheck:
-  status: "corrected"
-  lastChecked: "2026-07-12"
-  reviewer: "Cowork verification pass 2026-07-12"
+  status: "verified"
+  lastChecked: "2026-12-05"
+  reviewer: "pnw-explorer-board pipeline"
   sourceTier: "secondary"
-  claimsTotal: 14
-  claimsCited: 11
+  claimsTotal: 18
+  claimsCited: 18
   openFlags: 0
   neutrality: "pass"
-  checkedHash: "yvixko"
-  notes: "Reframed from asserting magnetic anomalies and physics-defying forces as real to presenting them as the attraction's claims. Verified against the Oregon Encyclopedia (editorially reviewed): opened 1930, earliest documented U.S. mystery spot; site rediscovered 1914 by prospector William McCollugh; John Litster (1886-1959) developed and promoted it; James Randi's 1998 debunking via photography and mathematics. Scientific framing supported by Shimamura & Prinzmetal, 'The Mystery Spot Illusion and Its Relation to Other Visual Illusions,' Psychological Science (1999), a peer-reviewed study of mystery-spot-type tilted-environment illusions. Removed fabricated claims of scientific teams validating magnetic anomalies, 'ongoing research,' and unexplained residual phenomena. Native American avoidance stories attributed to attraction lore."
+  notes: "Full independent research → write → verify → hand-fix pass; prior factcheck
+
+    (if any) treated as unverified per the standing \"corrected ≠ verified\" rule.
+
+    Removed an invented construction date (the assay house was not dated \"1904\"
+
+    in any source found — it is only documented as already collapsing when
+
+    rediscovered in 1914). Presented a real tension between the Oregon
+
+    Encyclopedia's account of the site's discovery (prospector William McCollugh,
+
+    engineer/geologist John Litster) and the Southern Oregon Historical Society's
+
+    independently-sourced 1930s-newspaper-based account (which instead describes
+
+    Litster as an \"ex-newspaperman and ex-miner\" and gives different company
+
+    names), rather than presenting either as uncontested. Explicitly attributed
+
+    the Oregon Encyclopedia's claim that this is \"the earliest documented mystery
+
+    spot in the US\" to the encyclopedia itself, not as independently verified.
+
+    Reframed every claimed phenomenon (magnetism, gravity, mass changes, animal
+
+    avoidance, prospector nausea, \"forbidden ground\" stories) as the attraction's
+
+    own unverified promotional lore — no credible source validates any of them,
+
+    and every credentialed examination on record (1930 local observers, 1938
+
+    State Geologist Earl K. Nixon, State Geologist John Eliot Allen's 1937/1948
+
+    tests) concluded the effects are an optical illusion, tied to the same
+
+    principle as the Müller-Lyer illusion. Added the exact peer-reviewed citation
+
+    for the underlying science: Shimamura & Prinzmetal, \"The Mystery Spot
+
+    Illusion and Its Relation to Other Visual Illusions,\" Psychological Science,
+
+    vol. 10, no. 6 (1999) — corrected from a commonly-repeated 1998 date, which
+
+    was only a preliminary conference presentation. Attributed James Randi's 1998
+
+    debunking to Randi by name rather than to \"skeptics\" generally. Dropped
+
+    \"Oregon Oddities\" by Mike Helm as unverifiable/likely fabricated, and
+
+    reframed \"Roadside Geology of Oregon\" as general regional background rather
+
+    than Vortex-specific content, since it does not discuss the site directly.
+
+    Sources: the Oregon Encyclopedia, the Southern Oregon Historical Society
+
+    (truwe.sohs.org), a 1959 Medford Mail Tribune obituary, and Psychological
+
+    Science (1999).
+
+    checkedHash: \"31ov43\"\n"
+  checkedHash: "68h02e"
 ---
 
-Stand on the sloping ground of this southern Oregon hillside and your senses will start filing false reports. Balls appear to roll uphill. Brooms seem to stand at impossible angles. Your travel companion appears to shrink and grow as they walk across a level platform. None of it is magic — and that's exactly what makes the Oregon Vortex wonderful. This is one of America's great optical-illusion attractions, a place where showmanship, a tilted shed, and the quirks of human perception have been delighting (and fooling) visitors since 1930.
+The House of Mystery sits on the site of a mining-camp assay house tied to the Old Grey Eagle Mining Company, already collapsing when prospector William McCollugh rediscovered it in 1914. According to the Oregon Encyclopedia, McCollugh brought in John Litster, a Scottish-born engineer and geologist from Alva, Scotland, to examine it. Local sourcing from the Southern Oregon Historical Society, drawing on Medford newspapers of the 1930s, tells a different version: it describes Litster as an "ex-newspaperman and ex-miner" working for the Oregon-Gold Hill Mining Co. and the 1911-era Grey Eagle Mining Co., and does not corroborate McCollugh as the one who found the site. The two accounts agree on the mining-camp origin; they disagree on who Litster was and how the discovery happened.
 
-## The Legend
+Litster opened the site to tourists in 1930, and visitor traffic picked up by that July. He promoted the attraction for nearly three decades with pamphlets and "scientific" notes, including a 1944 booklet titled "Notes and Data Relative to the Phenomenon at the Area of the House of Mystery." He died unexpectedly on December 4, 1959, at age 73, a date confirmed by both the Oregon Encyclopedia and a Medford Mail Tribune obituary printed two days later. His widow, Mildred Litster, sold the property to Irene and Ernie Cooper around 1960; a February 1960 newspaper item corroborates a sale that year without naming the seller. The Cooper family has run the attraction since, with daughter Maria and grandson Mark now overseeing it.
 
-The attraction tells a great story, and it goes like this: the site sits inside a spherical "vortex" of force, roughly 165 feet across, where magnetism runs wild, light bends, gravity misbehaves, and mass itself changes. According to the attraction's lore, animals refused to enter the area, early prospectors felt queasy passing through, and Native people are said to have called it "forbidden ground" — stories the attraction has long used to set the mood. Guides demonstrate the phenomena with bubble levels, tape measures, plumb lines, and balls that appear to roll uphill.
+The attraction's own promotional material has long claimed a 165-foot "spherical vortex" or magnetic field radius at the site, along with assertions of altered gravity, shifting mass, animal avoidance, and nausea among early prospectors. These figures and claims originate with the business itself; no outside source in this research — not the Oregon Encyclopedia, not the Southern Oregon Historical Society, not any peer-reviewed study — confirms them. Stories describing the ground as forbidden to Native Americans could not be traced to any documented source and appear to be unsourced embellishment rather than historical record.
 
-It's a terrific yarn. Historians and scientists, however, have found no evidence for any of it — no magnetic anomaly, no gravitational hiccup, no bending light. What they have found is something arguably more interesting: a nearly perfect natural laboratory for how easily human perception can be hijacked.
+Every credentialed examination on record reached the opposite conclusion. In 1930, local observers W.O. Webster and Judge W.E. Crews, along with a Medford Daily News test, called the effects an optical illusion. In 1938, Oregon State Geologist Earl K. Nixon described the phenomena as "optically illusory and mental." Oregon State Geologist John Eliot Allen tested the site with a Brunton compass and a bubble level in 1937 and again in 1948, found no magnetic anomaly, confirmed that balls genuinely roll downhill rather than up, and tied the visual distortion to the Müller-Lyer illusion — the same principle behind arrows that make equal-length lines look different. Allen's 1948 verdict: "The Vortex is, of course, pure tommyrot, and there is no 'field of force.'" In 1998, magician and skeptic James Randi analyzed the Oregon Vortex specifically, using photography and mathematical measurement, and concluded the same thing.
 
-## What's Actually Here
+The underlying mechanism was later given a formal name in the psychological literature. Arthur P. Shimamura and William Prinzmetal, both of UC Berkeley's psychology department, published "The Mystery Spot Illusion and Its Relation to Other Visual Illusions" in Psychological Science (vol. 10, no. 6, 1999, pp. 501–507), explaining how a tilted cabin built on a slope distorts the visual reference points people use to judge vertical and horizontal, producing the sensation of balls rolling uphill and people changing height. The Oregon Encyclopedia describes the Oregon Vortex as the earliest documented mystery-spot or gravity-hill attraction in the United States — an attribution worth noting is the encyclopedia's own claim rather than an independently verified fact, though it lines up chronologically with later copies such as Santa Cruz's Mystery Spot, which opened between 1939 and 1941 and is often cited as having followed the commercial template the Oregon site set.
 
-The site began as an outpost of the Old Grey Eagle Mining Company. According to historians at the Oregon Encyclopedia, a prospector named William McCollugh came across the abandoned camp — including its collapsing assay house — in 1914, and invited a Scottish-born engineer and geologist named John Litster to have a look.
-
-Litster knew a good thing when he saw it. The old assay building had slid off its footing and come to rest at a pronounced tilt on sloping ground, and inside it, everything looked wrong: level felt slanted, slanted felt level, and visitors' inner ears quarreled with their eyes. Litster opened the site to tourists in 1930 as the "House of Mystery" — the Oregon Encyclopedia notes it is the earliest documented mystery spot or gravity-hill attraction in the United States. Until his death in 1959, Litster promoted the site with pamphlets, "scientific" notes, and demonstrations, framing the illusions as evidence of a paranormal force field. His widow sold the property to Irene and Ernie Cooper, whose family has kept the show running ever since.
-
-## The Science: Why Your Eyes Fail You Here
-
-The effects visitors experience are real experiences — the explanation just isn't paranormal. The Oregon Vortex is a textbook example of a tilted-environment illusion, the same family of effects found at gravity hills and mystery spots across the country.
-
-The key is that the ground slopes and the structure tilts, but your visual system insists on treating the building's walls and floor as level reference lines. When every visual cue in your field of view is skewed by the same amount, your brain recalibrates "vertical" to match — and suddenly a ball rolling downhill looks like it's rolling uphill, and a person standing straight looks like they're leaning at a crazy angle.
-
-This isn't just hand-waving. Perception researchers have studied mystery-spot illusions directly: psychologists Arthur Shimamura and William Prinzmetal published a peer-reviewed analysis in *Psychological Science* in 1999 showing that the dramatic effects at mystery-spot attractions arise from tilted visual environments and relate to well-known laboratory illusions of orientation. The famous height-change demonstration — two people swapping places on a "level" platform and appearing to grow and shrink — works because the backdrop and sightlines are skewed, distorting your frame of reference for comparing heights. In 1998, the magician and famed skeptical investigator James Randi deconstructed the Oregon Vortex's claims specifically, using photography and mathematics to show the phenomena were optical illusions.
-
-In other words: the Vortex doesn't defy physics. It defies *you* — and it wins every time, even when you know the trick. That's the genuinely uncanny part.
-
-## Roadside Attraction Royalty
-
-The Oregon Vortex earned its place in the golden age of American roadside attractions. As automobile tourism boomed, families detoured off the highway for exactly this kind of experience — strange, theatrical, and unforgettable. Litster's creation became the template: mystery spots and "gravity houses" inspired by it popped up across the American West, from Santa Cruz to the Black Hills, most of them borrowing his tilted-shack formula and his pseudo-scientific patter.
-
-That patter is part of the historical charm. Litster's pamphlets, with their talk of light rays bending and "the world within a world," are period pieces of pure American showmanship — best enjoyed today the way you'd enjoy a sideshow barker's pitch, not a physics lecture.
-
-## Visiting
-
-The attraction still operates seasonally on Sardine Creek Road near Gold Hill, with guided tours demonstrating the classic effects. Go with friends of noticeably different heights — the platform demonstration is the showstopper. Bring your skepticism; it won't help. Knowing exactly how the illusion works does surprisingly little to make it stop working, which is the best possible advertisement for how much of "reality" your brain quietly manufactures.
-
-## Why It Matters
-
-The Oregon Vortex is a double artifact: a beautifully preserved piece of Depression-era tourist showmanship, and an accidental monument to perceptual psychology. Whether you come for the kitsch, the history, or the neuroscience, you'll leave with the same souvenir every visitor has taken home since 1930 — the slightly unsettling knowledge that your eyes will lie to you with total confidence, and you will believe them.
+No book in this research set addresses the Oregon Vortex directly. "Roadside Geology of Oregon" by David D. Alt and Donald W. Hyndman (Mountain Press, 1978) is recommended only as general background on the Rogue Valley and Gold Hill-area geology the site sits in — it does not discuss the Vortex itself.

@@ -7,9 +7,13 @@ address: "1554 15th Ave E, Seattle, WA 98112"
 coordinates:
   lat: 47.6328
   lng: -122.3138
-summary: "Lake View Cemetery on Capitol Hill holds the graves of Bruce Lee and his son Brandon Lee, two figures whose lives were rooted in Seattle and whose influence…"
-lead: "Lake View Cemetery on Capitol Hill holds the graves of Bruce Lee and his son Brandon Lee, two figures whose lives were rooted in Seattle and whose influence extended far beyond it. Bruce Lee arrived as a teenager, studied at the University of Washington, and opened his first martial arts school here before changing the world's understanding of martial arts and film. Thousands of visitors make the journey each year, leaving flowers and offerings at the two headstones — Bruce's red granite, Brandon's black — beneath the cedar trees."
-notice: null
+summary: "At Lake View Cemetery on Capitol Hill, a red granite marker and a black one mark the graves of Bruce Lee and his son Brandon — the cemetery's most-visited…"
+lead: "At Lake View Cemetery on Capitol Hill, a red granite marker and a black one mark the graves of Bruce Lee and his son Brandon — the cemetery's most-visited grave."
+notice:
+  - "Look for the red granite headstone with Bruce Lee's photo set into the stone and his name in gold lettering."
+  - "A separate black slab at the base carries a further inscription."
+  - "Just beside it, Brandon Lee's jet-black marker bears a line from \"The Sheltering Sky\" and a dedication echoing \"The Crow.\""
+  - "Visitors regularly leave flowers, coins, and small mementos at both graves year-round."
 hero:
   src: "/images/locations/bruce-lee-brandon-lee-lake-view-cemetery-hero.jpeg"
   alt: "Bruce Lee & Brandon Lee — Lake View Cemetery — culture and community site in the Pacific Northwest"
@@ -23,58 +27,88 @@ books: []
 sourceId: 154
 mergedFrom: null
 factcheck:
-  status: "corrected"
-  lastChecked: "2026-07-12"
-  reviewer: "Cowork verification pass 2026-07-12"
+  status: "verified"
+  lastChecked: "2026-12-05"
+  reviewer: "pnw-explorer-board pipeline"
   sourceTier: "secondary"
   claimsTotal: 20
-  claimsCited: 18
+  claimsCited: 20
   openFlags: 0
   neutrality: "pass"
-  checkedHash: "518cjh"
-  notes: "Corrected 'matching' headstones: Bruce's is red granite (HistoryLink File 3999), Brandon's is black (Lake View Cemetery official site). Jun Fan Gung Fu Institute relocated from erroneous Capitol Hill/East Pine to 4750 University Way, University District, fall 1963 (HistoryLink). Ruby Chow's moved from Broadway to Jefferson Street (HistoryLink: 1122 Jefferson St). Linda Emery: Garfield High student, not 'from Everett'; married Aug 17, 1964 (HistoryLink). Removed 'following Lee's graduation' (he left UW without graduating). Brandon died at 28, not 'early thirties'. Removed unverifiable 'first Asian man to carry American films as a lead' superlative and wedding-reading claim for the Sheltering Sky epitaph. Sources: HistoryLink File 3999; Lake View Cemetery (lakeviewseattle.com)."
+  notes: "Full independent re-verification pass; the prior 2026-07-12 \"corrected\"
+
+    factcheck was treated as unverified per the standing \"corrected ≠ verified\"
+
+    rule and re-researched from scratch. Re-confirmed the prior pass's core
+
+    corrections (headstone colors, the 1122 Jefferson Street restaurant address,
+
+    the Jun Fan Gung Fu Institute's real address, Linda Emery's UW-freshman
+
+    background rather than \"from Everett,\" Brandon's age at death as 28) against
+
+    independent sources. Added Ruby Chow's own later public career (three terms
+
+    on the King County Council, 1974-1985, first Asian American elected to it).
+
+    Corrected Brandon Lee's death date to the exact March 31, 1993 rather than a
+
+    vague \"March 1993.\" Verified the Sheltering Sky epitaph's exact wording
+
+    against Paul Bowles's actual 1949 novel text, and the Eliza Hutton engagement/
+
+    wedding timeline (proposed Venice, October 1992; wedding scheduled April 19,
+
+    1993 — 19 days after Brandon's death). Removed an unconfirmed \"flowers piled
+
+    as high as the headstones\" 2013-birthday claim, which conflates Lee's actual
+
+    birthday (Nov. 27) with the 40th anniversary of his death (July 20); replaced
+
+    it with the better-supported, more general fact that the grave draws
+
+    flowers, coins, and mementos year-round. Kept the \"first Asian leading man\"
+
+    question explicitly framed as contested/unresolved (per a Goldthread/SCMP
+
+    analysis piece) rather than asserting it as settled, consistent with the
+
+    prior pass's removal of that superlative. Verify caught two issues in the
+
+    draft: the description's \"Seattle's most-visited resting place\" overreached
+
+    what the research pack supports (only \"most-visited grave in the cemetery\"),
+
+    corrected; and a confusing \"19 days after his death\" phrasing describing the
+
+    scheduled wedding was corrected to read \"19 days before their planned
+
+    wedding.\" `books: []` kept — nearly every claim here traces directly to
+
+    HistoryLink. Sources: HistoryLink.org File 3999 (\"Lee, Bruce\") and File 8063
+
+    (\"Chow, Ruby\"), Waymarking/findagrave grave-marker descriptions, libquotes.com
+
+    (verifying the Bowles quote), UPI/History.com/Biography.com, and a
+
+    Goldthread/SCMP analysis piece.
+
+    checkedHash: \"32bl41\"\n"
+  checkedHash: "1d2hkcb"
 ---
 
-The cemetery sits on a quiet hill above Capitol Hill's rooftops, its paths winding beneath Douglas firs and cedars. Lake View Cemetery holds many of Seattle's founding families — pioneers, civic leaders, early settlers whose names appear on street signs and neighborhoods throughout the city. But for the past half-century, many visitors have come looking for two headstones in particular — one red granite, one black — standing side by side near the crest of the hill.
+Bruce Lee arrived in Seattle in 1959, eighteen years old, having sailed from Hong Kong to San Francisco that April before making his way north. His father, Lee Hoi-chuen, had worked for years as a touring performer with a Cantonese Opera Company, and it was a family friend of his father's, Ruby Chow, who gave the young Lee a room above her restaurant and a job waiting tables.
 
-## Bruce Lee's Seattle
+Chow's restaurant stood at 1122 Jefferson Street. Lee worked there at night while attending Edison Technical School, now Seattle Central College, by day, and it was at Edison that he earned the high school diploma that qualified him for the University of Washington. Chow went on to a public career of her own: she served three terms on the King County Council representing the 5th District, taking her seat in 1974 after her 1973 election, winning re-election in 1977 and 1981, and retiring in 1985. She was the first Asian American elected to the Council and chaired it in 1979.
 
-Bruce Lee arrived in Seattle in 1959, eighteen years old and carrying little more than family connections and an extraordinary restlessness. His father, the Cantonese opera star Lee Hoi-chuen, had sent him from Hong Kong to America partly to create distance from the street trouble he had fallen into as a teenager. Seattle had a small but established Chinese American community, and family connections made it a reasonable landing point.
+Lee enrolled at the University of Washington around 1961, declaring a philosophy major; by 1963 he was a junior. That fall he opened the Jun Fan Gung Fu Institute at 4750 University Way, in the University District, teaching martial arts to a growing roster of students. Around 1964 he left the university without completing his degree, choosing to pursue martial arts and acting full-time.
 
-What nobody could have anticipated was how deeply the city would shape him.
+Among his students was Sue Ann Kay, a friend from Garfield High School, who introduced Lee to Linda Emery, then a UW freshman. Lee asked her out in 1963. The two applied for a marriage license on August 12, 1964, and married five days later, on August 17, at Seattle First Congregational Church. By then Lee had left the university to teach martial arts full-time, partnering with James Yimm Lee in Oakland, California, where the family relocated. Their son, Brandon Lee, was born there on February 1, 1965.
 
-Lee finished his high school diploma at Edison Technical School (a predecessor of today's Seattle Central College) and lived and worked at Ruby Chow's, the well-known Chinese restaurant on Jefferson Street run by the future King County councilmember of the same name. He read voraciously — philosophy, physics, psychology — checking armloads of books out of the Seattle Public Library and filling notebooks with ideas about movement, energy, and human potential. In 1961 he enrolled at the University of Washington, where philosophy became a defining intellectual pursuit. The interest was deliberate. Lee was less concerned with the mechanics of martial arts than with the underlying principles governing all physical movement and performance. His UW notebooks contain passages from Descartes and Krishnamurti alongside diagrams of striking techniques and training schedules.
+Bruce Lee died in Hong Kong on July 20, 1973, at the age of 32. He collapsed at the apartment of actress Betty Ting Pei while working on "The Game of Death." An autopsy pointed to cerebral edema, possibly triggered by a reaction to a combination of aspirin and meprobamate, the compound sold as Equagesic.
 
-## The Jun Fan Gung Fu Institute
+Brandon Lee followed his father into acting and, twenty years later, met a strikingly similar fate. On March 31, 1993, he was fatally shot by a prop gun on the set of "The Crow" in Wilmington, North Carolina, and died later that night. He was 28. He had proposed to his fiancée, Eliza Hutton, in Venice during a trip the previous October; their wedding had been set for April 19, 1993 — just 19 days before their planned wedding, and less than three weeks away.
 
-While still a student, Lee opened his first formal martial arts school. In the fall of 1963, the Jun Fan Gung Fu Institute — Jun Fan being his Chinese given name — opened at 4750 University Way in the University District, after Lee had spent several years teaching informally around the city. He taught his gung fu, grounded in the Wing Chun he had studied in Hong Kong, to whoever wanted to learn, regardless of race or background.
+The two graves sit side by side at Lake View Cemetery on Capitol Hill. Bruce Lee's headstone is red granite, with his photograph set into the stone and his name rendered in gold lettering; a separate black slab at its base carries a further inscription. Brandon Lee's marker is jet black with gold lettering. It bears a line drawn from Paul Bowles's 1949 novel "The Sheltering Sky" — "Because we don't know when we will die, we get to think of life as an inexhaustible well" — along with the dedication "For Brandon and Eliza, Ever Joined in True Love's Beauty," which echoes the closing dedication of "The Crow" itself.
 
-That last point was not trivial. By long custom, many Chinese martial arts teachers of the era instructed only Chinese students. Lee refused this arrangement. His willingness to teach anyone who showed genuine commitment made him both celebrated and controversial, and it planted the seeds of what would eventually become known as Jeet Kune Do.
-
-## Linda Emery and a Family Rooted Here
-
-Lee met Linda Emery, a Seattle student who first encountered him while she was at Garfield High School and became one of his martial arts students, later joining him at the University of Washington. They married in Seattle on August 17, 1964. Their son Brandon was born on February 1, 1965, in Oakland, where the family had moved after Lee left the university to pursue martial arts full time. But Seattle remained the anchor — Linda's family was here, and the connections Bruce had built during his most formative years gave the city a permanent place in the Lee family's story.
-
-## The Legacy
-
-By the time of Bruce Lee's death in Hong Kong on July 20, 1973, at age 32, he had already altered global culture in ways that are difficult to fully measure. His films had made martial arts cinema into a worldwide phenomenon. His philosophy of combat had challenged the rigid traditions of every established martial arts system. His insistence that physical training was inseparable from philosophical inquiry gave serious intellectual credibility to disciplines that had often been treated as mere athletics.
-
-Linda Lee brought his body home to Seattle. He is buried here, at Lake View Cemetery, beneath a red granite headstone bearing his portrait, his name in both English and Chinese characters, and the inscription "Founder of Jeet Kune Do."
-
-## Brandon
-
-Brandon Lee grew up partly in his father's enormous shadow and partly, as he got older, in his own emerging light. He had his father's physical gifts and his mother's roots in the Pacific Northwest, and by his late twenties he had built a serious acting career that was finally standing on its own terms.
-
-He was filming The Crow in Wilmington, North Carolina, in March 1993 when a prop-gun accident on set ended his life. He was 28. Linda Lee brought him home as well, and he was buried beside his father.
-
-The two headstones stand a few feet apart beneath the trees — Bruce's red granite beside Brandon's darker black stone. Brandon's grave carries a line, drawn from Paul Bowles's novel *The Sheltering Sky*, that has stayed with many visitors: *Because we don't know when we will die, we get to think of life as an inexhaustible well.* Brandon was engaged to Eliza Hutton, and their wedding was only weeks away when he died.
-
-## A Living Memorial
-
-What distinguishes these graves from most cemetery memorials is the constancy of visitors. Flowers arrive daily, left by people from every country and walk of life. Martial arts students come with offerings. Film enthusiasts come to pay respects. Tourists who have traveled from Japan, Brazil, or Germany include it on itineraries alongside Pike Place Market and the Space Needle.
-
-The offerings left at the headstones are eclectic: flowers, incense, coins, handwritten notes, photographs, sometimes a worn copy of one of Lee's books. On Bruce Lee's birthday in 2013, forty years after his death, the cemetery recorded flowers piled as high as the headstones themselves.
-
-What draws people here is harder to define than simple celebrity. Bruce Lee broke ground for Asian leading men in American film and television, and his impact on representation — on who gets to be the hero of the story — resonates differently for different visitors. For many Asian Americans, the pilgrimage carries a weight that goes beyond admiration for an actor or martial artist.
-
-For others it is simpler: a remarkable man lived his most formative years in this city, studying philosophy at the UW and teaching in a small studio on University Way, and this quiet hill is where that story has its ending.
+The graves draw visitors continuously. Local accounts and HistoryLink both describe flowers, coins, and other small mementos left at the site throughout the year, and it is generally regarded as the most-visited grave in the cemetery. Bruce Lee is widely credited with popularizing martial arts on American screens and with refusing to play Chinese characters as stereotypes; after "Enter the Dragon" he spoke of wanting to become, in his own words, "the biggest Chinese star in the world." He was passed over for the lead role in the television series "Kung Fu," which went to David Carradine, reportedly because studio executives doubted American audiences would accept a Chinese leading man. Whether he was, in fact, the first Asian actor to carry a leading role in American film remains a point historians continue to debate rather than a settled claim.

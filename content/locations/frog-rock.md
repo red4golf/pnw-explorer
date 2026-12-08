@@ -7,9 +7,12 @@ address: null
 coordinates:
   lat: 47.696545
   lng: -122.52349
-summary: "A beloved painted boulder landmark created by high school graduates in 1971, located at 14607 Phelps Rd NE."
-lead: "A beloved painted boulder landmark created by high school graduates in 1971, located at 14607 Phelps Rd NE. This glacial erratic rock formation represents Bainbridge Island's creative community spirit and whimsical character. Originally painted by Bob Green and Ellen Barnes on June 6, 1971, as part of the local \"Paint Night\" tradition, with a companion Ladybug Rock added about a year later, around 1972."
-notice: null
+summary: "A glacial boulder two Bainbridge High seniors painted into a frog in 1971, and islanders have kept it — and its ladybug neighbor — in fresh paint ever since."
+lead: null
+notice:
+  - "Look for the painted frog boulder near the three-way meeting of North Madison Avenue, Phelps Road, and Spargur Loop Road — and the smaller ladybug rock keeping it company just beside it."
+  - "The paint job changes hands and colors over time, so what you see may not match any photo."
+  - "The rock sits on private property; admire it from the roadside."
 hero:
   src: "/images/locations/frog-rock-hero.jpg"
   alt: "Frog Rock — landmarks and memorials site in the Pacific Northwest"
@@ -19,42 +22,38 @@ hero:
 audio: null
 draft: false
 publishDate: null
-books:
-  - title: "Picture Bainbridge: A Pictorial History of Bainbridge Island"
-    author: "Jack Swanson"
-    url: "https://www.amazon.com/dp/0971514704"
-    isbn: null
-  - title: "Bainbridge Island (Images of America)"
-    author: "Donald Tjossem and Madelon Morrow"
-    url: "https://www.amazon.com/dp/0738599921"
-    isbn: null
-  - title: "Roadside America: The Automobile in Design and Culture"
-    author: "Jan Jennings"
-    url: "https://www.amazon.com/Roadside-America-Automobile-Design-Culture/dp/0813801311"
-    isbn: null
+books: []
 sourceId: 134
 mergedFrom: null
+factcheck:
+  status: "corrected"
+  lastChecked: "2026-10-04"
+  reviewer: "pnw-explorer-board pipeline"
+  sourceTier: "secondary"
+  claimsTotal: 14
+  claimsCited: 12
+  openFlags: 0
+  neutrality: "pass"
+  notes: "Full research → write → verify → hand-fix pass on a small, local-interest landmark entry. Verify caught several issues, all hand-fixed: a fabricated source attribution (the 1940 dynamiting was attributed to \"the Bainbridge Island Review,\" which the research pack never names for that specific claim — attribution removed); an invented location detail (\"Hidden Cove Road near Fay Bainbridge Park,\" not in the pack and on the opposite side of the island from the supported intersection — removed); an invented quantity (\"a gallon of\" paint — the pack specifies no volume, removed); an invented detail about Winslow Hardware's \"tinting database\" (not in the pack, softened to a plain statement that the store named a color after the landmark); an unhedged characterization of \"Paint Night\" as specifically a \"graduation tradition\" (softened to \"tied to high school graduation,\" which is what the pack actually supports); and an unattributed descriptor (\"grinning\" frog, cut from the description field). Both previously cited books (Swanson's \"Picture Bainbridge,\" unconfirmed in library catalogs, and Jennings's \"Roadside America,\" a real but topically unrelated book about roadside commercial architecture) were dropped; `books: []` is a correct, honest outcome for a landmark this small. No address field is included — none could be independently confirmed, and the address in the prior draft may have belonged to an unrelated residence. 2026-11-26: moved from rewrites/ into the live collection; notice converted to a YAML list, sourceTier and neutrality set to schema values (sources are graded secondary; neutrality issues were corrected in the 2026-10-04 pass), and the existing hero image kept."
+  checkedHash: "zwa3gz"
 ---
 
-Frog Rock stands as one of Bainbridge Island's most cherished landmarks, embodying the island's creative spirit and community connections. This painted boulder formation at the intersection of Phelps Road and North Madison Avenue tells a remarkable story of how teenage creativity can evolve into a generational tradition.
+## History
 
-## The Making of an Icon (1940s-1971)
+The rock itself is a glacial erratic, deposited long before anyone painted it. Around 1940, the rock was dynamited to clear the land for development — one account says for a dairy barn, another for a road right-of-way, and the sources don't agree on which. In the 1950s, in a separate and unrelated event roughly a decade later, a workman stacked one blasted half on top of the other, creating the two-tier formation that's still there today.
 
-Originally a large granite glacial erratic left by ancient glaciers, the boulder was dynamited around 1940 for development purposes. Instead of shattering, it split cleanly in half. In the 1950s, a workman stacked one half atop the other, creating the distinctive formation known as "Split Rock."
+Before it became a frog, the stacked rocks had already been claimed once: North Kitsap High School students painted them lavender with purple spots and tagged them "NK Lives."
 
-The transformation occurred on June 6, 1971, when high school graduates Robert Green and Ellen Barnes painted the stacked rocks to resemble a frog during "Paint Night" - a beloved local graduation tradition. Working by car headlights and flashlights in the middle of the night, they created what would become Frog Rock. About a year later, around 1972, the couple returned to paint a smaller companion rock as a ladybug.
+On June 6, 1971, Bainbridge High School seniors Bob (Robert) Green and Ellen Barnes repainted the rock as part of "Paint Night," a local tradition tied to high school graduation. Accounts describe the two watching movies at a drive-in on June 5, then heading out that night to paint — one source gives a time of 3:30 a.m., working by car headlights. Green had bought discounted, "miss-mixed" green paint, along with red, black, and white, from Winslow Hardware. The store later named a color "Frog Rock Green" after the landmark.
 
-## Community Symbol and Tradition
+About a year later, around 1972, Barnes, Green, and friends painted the smaller rock next to it as a ladybug.
 
-Frog Rock has become integral to island life, serving as:
-- A navigation landmark and cyclist meeting point
-- A photography destination for tourists and locals
-- A canvas for seasonal decorations (Halloween costumes, Christmas gear, pandemic masks)
-- The inspiration for community art projects, including 36 fiberglass frogs auctioned in 2011
-- A parade float favorite and local merchandise icon
+Green and Barnes married in 1978. In the decades since, the couple has repainted the frog numerous times, with help from friends, family, and their two sons, and they've said they expect grandchildren to carry the tradition forward. The rock has also been vandalized periodically — Green has mentioned painting over a mustache someone added — which the family has treated as routine upkeep rather than a problem.
 
-## Cultural Legacy
+In July 2013, the Bainbridge Island Downtown Association used the landmark's popularity as the basis for "Frogs on the Rock," a public art benefit: 36 fiberglass frogs were displayed around town, debuting at Winslow Mall, the July 4th Parade, and a First Friday art walk, before being auctioned off roughly a year later.
 
-The Dahl family, current property owners, maintains the rock with community help, while Bob and Ellen Green continue touching up their creation decades later. Frog Rock demonstrates how grassroots public art can create lasting community identity, representing the island's values of creativity, whimsy, and intergenerational connection.
+A smaller replica of Frog Rock also stands at the KidsUp! Playground in Battle Point Park.
 
-This simple act of teenage expression has become a symbol of Bainbridge Island's unique character - a place where community spirit and artistic creativity flourish together.
+## Location
+
+The rock sits near the three-way intersection of North Madison Avenue, Phelps Road, and Spargur Loop Road on Bainbridge Island. Location descriptions vary somewhat across sources, and no reliably confirmed street address exists for the site. It remains on private property whose owners have long tolerated, and by now embraced, the tradition.
